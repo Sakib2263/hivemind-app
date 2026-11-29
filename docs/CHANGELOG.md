@@ -1,5 +1,17 @@
 # What's new
 
+## 2026.11.29.2 — November 29, 2026
+
+- **Fixed:** When another git process is busy in a project, a job now waits a minute and retries instead of failing in 2 seconds.
+- **Fixed:** A test that can't import a local helper is now reported as a broken check, not as a missing package you need to install.
+- **Fixed:** Undoing a failed job also restores files it listed one folder up, while files outside the project are never touched.
+- **Improved:** The app fits every screen size: phone, tablet, laptop and wide monitors. Cards fill the row on big screens, nothing scrolls sideways on a phone, and every button is easy to tap.
+- **Improved:** One consistent look: the same amber accent in dark and light mode, one button style, one page header, and the same page width on every screen.
+- **New:** Skills & tools: turn off or remove skills and tools you don't need on this PC, see how much space each uses, and restore them any time.
+- **Fixed:** Chats could fail to open with "This panel failed".
+- **Fixed:** Save & update waits up to 2 minutes for running jobs instead of quietly not saving, and the patch notes title no longer shows up as a note.
+- **Fixed:** Background jobs no longer undo changes other people made in the same folder.
+
 ## 2026.11.27.2 — November 27, 2026
 
 - **Improved:** Local AI answers short questions in a few seconds: hidden thinking is off by default, and the vision file only loads when needed so the model stays in graphics memory.
@@ -9,7 +21,6 @@
 
 ## 2026.11.27.1 — November 27, 2026
 
-- **Improved:** # Patch notes for the next publish
 - **Improved:** Quick questions and reviews use your local AI model first when it is running, then cloud models.
 - **Fixed:** Hivemind finds the local model and signs in to it correctly.
 - **Improved:** Local AI starts again by itself when the app starts, if it was running before.
