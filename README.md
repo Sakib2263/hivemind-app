@@ -9,7 +9,7 @@ One lead AI plans. Free and low-cost AIs do the typing. Scripts check every resu
 
 <p align="center">
 
-[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20(.exe)-F5A524?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-F5A524?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 
 </p>
 
