@@ -1,5 +1,14 @@
 # What's new
 
+## 2026.11.30.2 — November 30, 2026
+
+- **Fixed:** Signing in to Codex, Claude Code, Antigravity and opencode works on Windows. A sign-in window opens; finish there and the app picks it up.
+- **Fixed:** Codex, Claude Code, Antigravity and opencode show up in AI models again, and you can find them with search.
+- **Fixed:** You can always sign in again: the sign-in buttons stay after a sign-in, and stay even when a model check fails.
+- **Fixed:** In Setup, an account that isn't working offers Sign in, not only Check again.
+- **Improved:** If a sign-in fails, its window stays open so you can read why. A tool that isn't installed yet says how to install it.
+- **Fixed:** The usage meter refreshes again on Windows.
+
 ## 2026.11.30.1 — November 30, 2026
 
 - **New:** A Windows installer. Download one file, run it, and Hivemind Control opens. No WSL, no Python, no other setup first.
