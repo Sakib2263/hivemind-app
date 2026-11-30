@@ -7,6 +7,15 @@
 <p align="center"><b>A whole AI team on your PC, run from one window.</b><br>
 One lead AI plans. Free and low-cost AIs do the typing. Scripts check every result. You stay in charge.</p>
 
+<p align="center">
+
+[![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20(.exe)-F5A524?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
+
+</p>
+
+<p align="center"><b>Windows 10/11, 64-bit.</b> On the release page, under <b>Assets</b>, download <code>HivemindControl-Setup-&lt;version&gt;.exe</code> and run it.<br>
+No admin rights needed. If Windows says "Windows protected your PC", click <b>More info</b> -> <b>Run anyway</b>. <a href="#get-it">Install steps</a></p>
+
 <p align="center"><img alt="How Hivemind works" src="assets/how-it-works.svg" width="900"></p>
 
 ## Two ways to use it
