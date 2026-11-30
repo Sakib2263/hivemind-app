@@ -1,5 +1,19 @@
 # What's new
 
+## 2026.12.01.2 — December 1, 2026
+
+- **New:** Use Hivemind from Claude Desktop, Claude Code, Codex and Antigravity. Setup > Use Hivemind from your AI apps connects them in one click; a chat there can then hand work to your worker team, follow it and read the result.
+- **New:** Signing in to a tool that isn't installed yet offers to install it right there, then starts the sign-in by itself.
+- **New:** Antigravity CLI installs from the app. Install AI tools now includes it, and tools you already have are only updated when a newer version exists.
+- **New:** A Start with Windows switch in Settings.
+- **Improved:** Install buttons show progress and the result, and the status updates by itself.
+- **Improved:** The download page keeps the latest version and the one before it, for going back if needed.
+- **New:** Hivemind Control updates itself. When a newer version is out, an Update button appears at the top; one click downloads it, checks it is genuine, installs it and reopens the app. Settings, keys, chats and projects stay.
+- **New:** Status refreshes by itself. After you sign in, add a key or install tools, the app re-checks those AI models and updates AI models and Setup right away, with a clear message if something did not work.
+- **Fixed:** "The local daemon is not reachable" errors. An unexpected problem now shows a readable message instead, and the background service restarts by itself if it ever stops.
+- **Improved:** Sign-in messages say plainly whether you are signed in, the sign-in failed, or it was closed early.
+- **Improved:** This update and every later one install in place: this is the last update you need to download by hand.
+
 ## 2026.11.30.2 — November 30, 2026
 
 - **Fixed:** Signing in to Codex, Claude Code, Antigravity and opencode works on Windows. A sign-in window opens; finish there and the app picks it up.

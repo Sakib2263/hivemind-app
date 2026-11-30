@@ -123,7 +123,7 @@ re-run, with no bad change shipped. The lead AI wrote the plan and reviewed resu
 
 Check the download (optional): its SHA-256 is in `SHA256SUMS.txt` on the same release page. In PowerShell:
 `Get-FileHash .\HivemindControl-Setup-<version>.exe`.
-Updates: download the newer setup file and run it; your settings, keys and projects stay. Uninstall from Windows Settings -> Apps.
+Updates: Hivemind Control tells you when a newer version is out and updates itself in one click; your settings, keys and projects stay. The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
 Mac and Linux versions are coming later.
 
 - [Requirements](docs/REQUIREMENTS.md) · [Questions and fixes](docs/FAQ.md) · [What's new](docs/CHANGELOG.md)
