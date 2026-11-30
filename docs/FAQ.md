@@ -3,11 +3,17 @@
 **It says "Open Hivemind Control from its launcher".**
 The window lost its sign-in because the app restarted. Open it again from the shortcut.
 
+**Windows says "Windows protected your PC".**
+This beta is not code-signed yet. Click **More info**, then **Run anyway**. You can check the file against `SHA256SUMS.txt` on the release page first.
+
 **The app doesn't open.**
-Run Setup > Check everything. The details are in the `logs` folder of your kit.
+Right-click the Hivemind icon in the tray and choose **Restart**. Details are in `%LOCALAPPDATA%\Hivemind\logs`.
+
+**How do I update or uninstall?**
+Run the newer setup file from the releases page; your settings, keys and projects stay. Uninstall from Windows Settings > Apps > Hivemind Control.
 
 **Save & update fails at the upload step.**
-Install Git for Windows: `winget install --id Git.Git -e`, then try again.
+Setup > This PC > **Install basics** installs Git. Then try again.
 
 **A job failed. What now?**
 Open it in Jobs to see each try, the check result and why it stopped. Limits and sign-in problems move the job to the next model by itself.

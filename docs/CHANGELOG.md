@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.11.30.1 — November 30, 2026
+
+- **New:** A Windows installer. Download one file, run it, and Hivemind Control opens. No WSL, no Python, no other setup first.
+- **New:** Hivemind Control runs natively on Windows 10 and 11, with a tray icon (Open, Restart, Quit) and an optional start at sign-in.
+- **New:** Setup installs the tools you are missing with one click: Git, Node.js, free AI models (opencode), Codex, Claude Code and ffmpeg. Tools you already have are skipped.
+- **Improved:** Installs for your Windows account only, without admin rights. Updates keep your settings, keys and projects; uninstalling asks before removing them.
+- **Fixed:** Two copies of the app can no longer share one port by accident.
+
 ## 2026.11.29.2 — November 29, 2026
 
 - **Fixed:** When another git process is busy in a project, a job now waits a minute and retries instead of failing in 2 seconds.

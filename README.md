@@ -104,10 +104,18 @@ worker time. 7 runs passed on the first check; the rest were caught by the check
 re-run, with no bad change shipped. The lead AI wrote the plan and reviewed results; it typed almost none of the code.
 
 ## Get it
-The first public download is on its way. Click **Watch -> Custom -> Releases** at the top of this page to hear when it is out.
-It will be one installer: run it, and the app checks and sets up everything else for you, with progress shown.
+**Windows 10 or 11 (64-bit):** download **`HivemindControl-Setup-<version>.exe`** from the
+[latest release](../../releases/latest) (under **Assets**) and run it.
 
-Before then, see what you will need and what has changed:
+1. Run the setup file. It installs for your Windows account only, no admin rights needed, in about a minute.
+2. Windows may say *"Windows protected your PC"* because this beta is not signed yet. Click **More info -> Run anyway**.
+3. Hivemind Control opens. In **Setup**, install the tools you want with one click, then add a free key (OpenCode Zen or Groq)
+   or sign in to the AI accounts you already have. Everything else is optional.
+
+Check the download (optional): its SHA-256 is in `SHA256SUMS.txt` on the same release page. In PowerShell:
+`Get-FileHash .\HivemindControl-Setup-<version>.exe`.
+Updates: download the newer setup file and run it; your settings, keys and projects stay. Uninstall from Windows Settings -> Apps.
+Mac and Linux versions are coming later.
 
 - [Requirements](docs/REQUIREMENTS.md) · [Questions and fixes](docs/FAQ.md) · [What's new](docs/CHANGELOG.md)
 
