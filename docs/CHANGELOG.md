@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.01.3 — December 1, 2026
+
+- **Fixed:** Connect for Claude Desktop now finds the settings file your Claude actually reads (newer versions keep it in a different folder), keeps all of Claude's own settings, and shows the exact file it changed.
+- **Fixed:** If an app's settings file is broken, Connect leaves it untouched and tells you which file to fix.
+- **Fixed:** The folder picker works in the Windows app: drives, Up, and a New folder button.
+- **New:** Choose where new chats and projects go (Where should this chat work? > Change), on any drive.
+- **Changed:** New chats and projects now go to a Hivemind folder in your user folder by default, not a hidden app folder. Older chats still show.
+
 ## 2026.12.01.2 — December 1, 2026
 
 - **New:** Use Hivemind from Claude Desktop, Claude Code, Codex and Antigravity. Setup > Use Hivemind from your AI apps connects them in one click; a chat there can then hand work to your worker team, follow it and read the result.
