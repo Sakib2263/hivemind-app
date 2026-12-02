@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.02.2 — December 2, 2026
+
+- **Improved:** In-app software updates now show live step-by-step progress, a progress bar, and an expandable log while building, keep your open window signed in across restart, and reload automatically once ready.
+- **Improved:** Dashboard layout now places **The comb** right above the fold under balanced **Tokens today** and **Worker engine** cards, and keeps **Needs you** compact at full width (showing top 4 items with a **Show all** toggle).
+- **Improved:** **AI models** now ranks Lead & Planning models first (`Lead` badge, proper numeric priority sorting), followed by Builders and backup APIs.
+- **New:** Local **Import keys.env** and **Export keys.env** buttons on **AI models** and **Setup** let you back up keys to move between PCs or paste/upload a `keys.env` file and automatically re-check all providers.
+- **Fixed:** Publishing the app site no longer flags the `LICENSE` author copyright notice line as private content.
+
 ## 2026.12.01.3 — December 1, 2026
 
 - **Fixed:** Connect for Claude Desktop now finds the settings file your Claude actually reads (newer versions keep it in a different folder), keeps all of Claude's own settings, and shows the exact file it changed.
