@@ -1,5 +1,12 @@
 # What's new
 
+## 2026.12.07.2 — December 7, 2026
+
+- **Improved:** - **Obscura Browser integration**: Added built-in discovery & one-click setup for the lightweight Rust Obscura headless browser in Skills & tools > MCP servers & plugins (enabled by default for Local AI, Claude, Codex, OpenCode, and Antigravity), plus optional Obscura CDP mode (`--obscura` / `--browser=auto`) in `webqa.cjs` with automatic Chrome/Chromium fallback for WebGL and heavy canvas sites.
+- **Improved:** - **Live in-chat output previews for all models**: Local AI (`opencode:local`), OpenCode, and Codex now receive the same `./out/` output-saving hint as Claude, and Hivemind streams incremental output updates during tool calls so images, videos, audio clips, and HTML pages preview live in Chat and the Chat Side Panel while the assistant is still working.
+- **Improved:** - **HTML expand & inline audio**: Added **Expand** (full-screen viewer) and **Open in new tab** buttons to HTML `<iframe>` previews plus inline `<audio>` playback in Chat and the Chat Side Panel.
+- **Improved:** - **Lean Local AI MCP isolation**: Local AI (`opencode:local`) explicitly disables non-Local-AI global OpenCode MCP servers at runtime so local models stay fast and focused on their selected lean MCPs.
+
 ## 2026.12.07.1 — December 7, 2026
 
 - **Improved:** Publishes v2026.12.06.1 (Qwen4 35B 100K, MTP speed tuning, download/test manager, auto-approve permissions, workspace snapshot & spill-safe MCP).
