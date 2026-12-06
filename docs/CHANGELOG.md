@@ -1,5 +1,14 @@
 # What's new
 
+## 2026.12.06.1 — December 6, 2026
+
+- **New:** Local AI now defaults to **Qwen4 35B (`UD-IQ4_XS`)** with `llama.cpp` engram lazy-mode SSD offloading, multi-shard GGUF download/import, and hybrid-MoE memory guard for 80K–100K+ context windows.
+- **New:** Context window selector (`16K`–`128K`) and live context badge in **Setup > Local AI**, letting you adjust context window per setup and auto-restart cleanly.
+- **New:** Built-in Local AI **Download Manager & Model Tester** in Hivemind Control, CLI (`scripts/localai_cli.py`), and MCP server (`hivemind_local_download`, `hivemind_local_status`, `hivemind_local_test`) — choose any download folder on your PC, track live multi-file progress (GB, %, MB/s, ETA, Pause/Resume/Cancel), download custom Hugging Face GGUF models, and run speed + tool-calling self-tests from the UI or any connected agent (Claude, Antigravity, Codex, OpenCode).
+- **Improved:** **Qwen4 35B (Local · 100K)** appears directly in the Chat & Project main lead picker with full 100K OpenCode context, native MTP speculative decoding + `--parallel 1` + `q4_0` KV tuning (`34–37 tok/s`), and automatic read/write/edit/bash/web permissions so local and OpenCode tasks run without pausing for approval.
+- **Improved:** Relay workers now receive a compact (`<=1.5 KB`, `<250 ms`) **Workspace Snapshot** (git state, 2-level layout, project scripts, and target file line counts) plus ANSI-stripped **head-tail folded** failure logs so root-cause errors and summaries both survive repair retries.
+- **Improved:** Hivemind MCP (`hm_mcp.py`) now enforces a spill-safe `<=8.8 KB` UTF-8 inline cap with head-tail check folding, supports batched `hivemind_job(ids=[...])` status checks (up to 10 jobs per call), and registers its 4 core tools as eager in Antigravity (`connect_apps.py`).
+
 ## 2026.12.02.2 — December 2, 2026
 
 - **Improved:** In-app software updates now show live step-by-step progress, a progress bar, and an expandable log while building, keep your open window signed in across restart, and reload automatically once ready.
