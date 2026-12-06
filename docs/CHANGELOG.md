@@ -1,5 +1,15 @@
 # What's new
 
+## 2026.12.07.1 — December 7, 2026
+
+- **Improved:** Publishes v2026.12.06.1 (Qwen4 35B 100K, MTP speed tuning, download/test manager, auto-approve permissions, workspace snapshot & spill-safe MCP).
+- **Fixed:** Claude Desktop detection now finds Store/MSIX, Claude-Data, classic AppData, Program Files, macOS/Linux, and running installs (including from WSL) and writes Windows-compatible MCP paths.
+- **Fixed:** Local AI models like Qwen4 35B now appear with friendly names and context size in Chat and Project Settings dropdowns, and updates sync config catalogs automatically.
+- **Fixed:** Local AI setup and download now preserve your chosen models folder, detect already-downloaded model shards on disk by filename to skip re-downloading, and show a "Found on disk" badge.
+- **Improved:** - **Added:** Unified MCP & Plugins Hub in Skills & tools — 1-click import of existing MCPs and plugins (Antigravity, Claude, Codex, OpenCode, `agy-fast`, `polyweaver`, Hivemind relay) synced across all models, with a per-MCP "Local AI" toggle.
+- **Improved:** Local AI chats (`Qwen4 35B`) now keep multi-turn conversation memory, auto-start Local AI if stopped, pass Chat Effort (`Low/Medium/High`) to `reasoning_effort`, inject a compact Local Operating Contract + matched skill cheat-sheets, record token usage cleanly, trigger handoff earlier (~40K cap), and honor Project Settings' Default model.
+- **Fixed:** Doctor & Save secret scanner no longer false-positives on non-secret Local AI settings (`LOCAL_HOME_MODEL`, `LOCAL_HOME_URL`, `LOCAL_HOME_THINKING`); fixed array formatting & wrapping on Setup doctor rows, Local AI card rows, and the MCP & Plugins Hub layout.
+
 ## 2026.12.06.1 — December 6, 2026
 
 - **New:** Local AI now defaults to **Qwen4 35B (`UD-IQ4_XS`)** with `llama.cpp` engram lazy-mode SSD offloading, multi-shard GGUF download/import, and hybrid-MoE memory guard for 80K–100K+ context windows.
