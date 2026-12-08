@@ -1,5 +1,17 @@
 # What's new
 
+## 2026.12.08.1 — December 8, 2026
+
+- **Improved:** - **Fixed Qwen4 35B `reasoning_effort "medium"` HTTP 400 error**: Local AI (`opencode:local` and relay workers) now respects `LOCAL_HOME_THINKING=off` on default/low/medium effort (omitting `reasoning_effort`) and normalizes `"medium"` to `"low"` for Qwen4 models whose `llama.cpp` chat template only supports `low`, `high`, and `xhigh`.
+- **Improved:** - **Switch models mid-chat in the same Hivemind Chat**: Unlocked the Lead, Claude model, and Effort pickers between turns so you can plan with one model, switch to Local AI (Qwen4) or Codex to build, and switch to another model to review/evaluate — all inside the same chat session with shared conversation history and per-turn model labels.
+- **Improved:** - **Fixed OpenCode / Local AI chat log persistence**: OpenCode `text` and `tool_use` events are now persisted directly to `.hivemind/chats/*.md` so reopening Local AI chats and switching models mid-chat preserves every reply and touched file.
+- **Improved:** - **Fixed Anthropic & Antigravity token history (daily & weekly analytics)**: Added exact per-turn Antigravity transcript collection (Desktop + CLI, covering Gemini and Claude models), fixed Claude Code streaming dedupe to keep final output token totals instead of the first chunk, merged Hivemind own-usage ledger rows, fixed provider grouping for `claude-code`/`opus`/`sonnet`/`haiku`/`gemini`/`neon`/`qwen` (no longer bucketed under Other), fixed `prices.json` `per_million`/`cached` cost calculation, and auto-backfilled daily usage rollups.
+- **Improved:** - **Obscura Browser integration**: Added built-in discovery & one-click setup for the lightweight Rust Obscura headless browser in Skills & tools > MCP servers & plugins (enabled by default for Local AI, Claude, Codex, OpenCode, and Antigravity), plus optional Obscura CDP mode (`--obscura` / `--browser=auto`) in `webqa.cjs` with automatic Chrome/Chromium fallback for WebGL and heavy canvas sites.
+- **Improved:** - **Live in-chat output previews for all models**: Local AI (`opencode:local`), OpenCode, and Codex now receive the same `./out/` output-saving hint as Claude, and Hivemind streams incremental output updates during tool calls so images, videos, audio clips, and HTML pages preview live in Chat and the Chat Side Panel while the assistant is still working.
+- **Improved:** - **HTML expand & inline audio**: Added **Expand** (full-screen viewer) and **Open in new tab** buttons to HTML `<iframe>` previews plus inline `<audio>` playback in Chat and the Chat Side Panel.
+- **Improved:** - **Lean Local AI MCP isolation**: Local AI (`opencode:local`) explicitly disables non-Local-AI global OpenCode MCP servers at runtime so local models stay fast and focused on their selected lean MCPs.
+- **Improved:** - **Daily Claude token log**: Claude lead work (chats in the Claude app, logged in the lead log) now appears in the daily token history per day and per model, marked as estimates, next to Claude Code and the other providers.
+
 ## 2026.12.07.2 — December 7, 2026
 
 - **Improved:** - **Obscura Browser integration**: Added built-in discovery & one-click setup for the lightweight Rust Obscura headless browser in Skills & tools > MCP servers & plugins (enabled by default for Local AI, Claude, Codex, OpenCode, and Antigravity), plus optional Obscura CDP mode (`--obscura` / `--browser=auto`) in `webqa.cjs` with automatic Chrome/Chromium fallback for WebGL and heavy canvas sites.
