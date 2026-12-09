@@ -1,5 +1,9 @@
 # What's new
 
+## 2026.12.09.1 — December 9, 2026
+
+- **Improved:** - **Live thinking & reasoning previews in Chat**: While waiting for an answer, Chat now streams and displays each model's live thinking/reasoning text (Qwen4/OpenCode, Claude, Codex, and Antigravity) inside a live-scrolling card that auto-collapses into a toggleable `Reasoning` drawer once the reply arrives, without bloating saved chat transcripts.
+
 ## 2026.12.08.1 — December 8, 2026
 
 - **Improved:** - **Fixed Qwen4 35B `reasoning_effort "medium"` HTTP 400 error**: Local AI (`opencode:local` and relay workers) now respects `LOCAL_HOME_THINKING=off` on default/low/medium effort (omitting `reasoning_effort`) and normalizes `"medium"` to `"low"` for Qwen4 models whose `llama.cpp` chat template only supports `low`, `high`, and `xhigh`.
