@@ -10,19 +10,19 @@ One lead AI plans. Free and low-cost AIs do the typing. Scripts check every resu
 <p align="center">
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-F5A524?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
+[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-Ubuntu%20%2F%20All%20Distros%20%28.tar.gz%29-E95420?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
 
 </p>
 
-<p align="center"><b>Windows 10/11, 64-bit.</b> On the release page, under <b>Assets</b>, download <code>HivemindControl-Setup-&lt;version&gt;.exe</code> and run it.<br>
-No admin rights needed. If Windows says "Windows protected your PC", click <b>More info</b> -> <b>Run anyway</b>. <a href="#get-it">Install steps</a></p>
+<p align="center"><b>Windows 10/11 (64-bit) &amp; Linux (Ubuntu 20.04–24.04+, Debian, Fedora, Arch).</b> Also works as an <b>MCP / Agent Plugin</b> for Claude Desktop, Claude Code, Codex, Antigravity, OpenCode &amp; Cursor.<br>
+No admin rights or sudo needed. <a href="#get-it">Install steps</a> · <a href="docs/LINUX.md">Linux guide</a></p>
 
 <p align="center"><img alt="How Hivemind works" src="assets/how-it-works.svg" width="900"></p>
 
 ## Two ways to use it
 <p align="center"><img alt="Two ways to use Hivemind" src="assets/two-ways.svg" width="900"></p>
 
-- **With your AI app.** Keep working in Claude desktop, Claude Code or Codex desktop as your lead. Hivemind runs the worker
-  engine in the background, hands jobs to the right models, tracks limits and usage, and tells you when something needs you.
+- **As an MCP plugin inside your AI app.** Keep working in Claude Desktop, Claude Code, Codex, Antigravity, OpenCode, or Cursor as your lead. Every release includes `hivemind-mcp` + `plugin.json` / `mcp_config.json` (one-click **Connect** in Settings, or `hivemind --connect all` / `hivemind-mcp --print-config`). Hivemind runs the worker engine in the background, hands jobs to the right models, tracks limits and usage, and tells you when something needs you.
 - **Hivemind alone.** Do everything in the Hivemind window: chat, projects and jobs. Sign in to providers and add API keys from
   the **AI models** screen; Hivemind finds the new models and starts using them.
 
@@ -124,9 +124,14 @@ re-run, with no bad change shipped. The lead AI wrote the plan and reviewed resu
 Check the download (optional): its SHA-256 is in `SHA256SUMS.txt` on the same release page. In PowerShell:
 `Get-FileHash .\HivemindControl-Setup-<version>.exe`.
 Updates: Hivemind Control tells you when a newer version is out and updates itself in one click; your settings, keys and projects stay. The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
-Mac and Linux versions are coming later.
 
-- [Requirements](docs/REQUIREMENTS.md) · [Questions and fixes](docs/FAQ.md) · [What's new](docs/CHANGELOG.md)
+**Linux (Ubuntu 20.04 / 22.04 / 24.04+, Debian, Fedora, Arch — x86_64 & ARM64):** download **`HivemindControl-Linux-<version>.tar.gz`** from the [latest release](../../releases/latest), extract, and run `./install.sh` (no `sudo`, PEP 668 safe, Python 3.10+ stdlib only). See the full [Linux install & troubleshooting guide](docs/LINUX.md).
+
+**Use as an MCP / Agent Plugin (Windows & Linux):** open **Settings -> Connect AI apps** (or run `hivemind --connect all` / `hivemind-mcp --print-config` / `hivemind-mcp --check`). See the full [MCP & Agent Plugin guide](docs/MCP.md).
+
+macOS version is planned next.
+
+- [Requirements](docs/REQUIREMENTS.md) · [Linux guide](docs/LINUX.md) · [MCP & Plugin guide](docs/MCP.md) · [Questions and fixes](docs/FAQ.md) · [What's new](docs/CHANGELOG.md)
 
 ## Licence
 Free for personal and other noncommercial use under the PolyForm Noncommercial License 1.0.0 ([LICENSE](LICENSE)).

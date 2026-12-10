@@ -1,0 +1,98 @@
+# Using Hivemind Control as an MCP Server / Agent Plugin
+
+Every Hivemind Control release (Windows and Linux) works in **two modes** out of the box:
+
+1. **Standalone Control Center App** — open Hivemind Control in its own window for chat, projects, jobs, usage analytics, and Local AI management.
+2. **MCP Server / Agent Plugin (`hivemind-mcp`)** — connect Hivemind directly into your favorite AI coding agent so that agent can delegate background jobs to free/low-cost/local models, vet plans, check status, and manage local GGUF models over standard MCP (Model Context Protocol, stdio JSON-RPC).
+
+## Supported AI Agents
+
+| Agent | Auto-Connect Supported | Config File |
+|---|---|---|
+| **Claude Desktop** | Yes | `claude_desktop_config.json` (Store/MSIX, AppData, macOS, Linux) |
+| **Claude Code** | Yes | `~/.claude.json` |
+| **Codex CLI** | Yes | `~/.codex/config.toml` |
+| **Antigravity** | Yes | `~/.gemini/config/mcp_config.json` |
+| **OpenCode** | Yes | `~/.config/opencode/opencode.json` |
+| **Cursor** | Yes | `~/.cursor/mcp.json` |
+| **Any other MCP client** | Yes (`--print-config`) | Standard `mcpServers.hivemind` JSON |
+
+## Option 1: One-Click Connect (Inside Hivemind Control)
+
+1. Open **Hivemind Control**.
+2. Go to **Settings -> Connect AI apps** (or **Skills & tools -> MCP servers & plugins**).
+3. Click **Connect** next to any installed agent. Restart that agent once to load the `hivemind` tools.
+
+## Option 2: Connect from the Terminal (Windows & Linux)
+
+**Linux:**
+```bash
+# Auto-connect all detected AI apps (Claude Code, Codex, Antigravity, OpenCode, Cursor, Claude Desktop)
+hivemind --connect all
+
+# Connect a single app
+hivemind --connect cursor
+
+# Verify the MCP server & list all 10 tools
+hivemind-mcp --check
+
+# Print ready-to-paste JSON for any custom MCP client
+hivemind-mcp --print-config
+```
+
+**Windows (PowerShell / Command Prompt):**
+Inside your install folder (`%LOCALAPPDATA%\Hivemind` by default):
+```powershell
+.\hivemind-mcp.cmd --connect all
+.\hivemind-mcp.cmd --check
+.\hivemind-mcp.cmd --print-config
+```
+
+## Option 3: Manual MCP JSON Config
+
+Every release ships `plugin.json` and `mcp_config.json` in the install folder. To add Hivemind manually to any MCP client (Cursor, Claude Desktop, Antigravity, Windsurf, Cline, etc.), paste the output of `hivemind-mcp --print-config`:
+
+**Linux example:**
+```json
+{
+  "mcpServers": {
+    "hivemind": {
+      "command": "/home/<you>/.local/bin/hivemind-mcp",
+      "args": []
+    }
+  }
+}
+```
+
+**Windows example:**
+```json
+{
+  "mcpServers": {
+    "hivemind": {
+      "command": "C:\\Users\\<you>\\AppData\\Local\\Hivemind\\hivemind-mcp.cmd",
+      "args": []
+    }
+  }
+}
+```
+
+## Tools Exposed by the Hivemind MCP Server
+
+| Tool | What it does |
+|---|---|
+| `hivemind_status` | Relay status, running/waiting jobs, and recent outcomes |
+| `hivemind_submit_job` | Queue a background coding, review, research, or verification job on free/low-cost/local workers |
+| `hivemind_job` | Inspect one or more job records (supports batched `ids` with head/tail folding) |
+| `hivemind_jobs` | List recent jobs filtered by status |
+| `hivemind_cancel_job` | Cancel a queued or running job cleanly |
+| `hivemind_models` | List configured providers, free/paid workers, and health status |
+| `hivemind_plan_vet` | Run a cross-vendor read-only plan review before coding |
+| `hivemind_local_status` | Inspect local AI hardware, installed GGUF models, and running llama-server status |
+| `hivemind_local_download` | Track, pause, resume, or start Hugging Face GGUF downloads into any folder |
+| `hivemind_local_test` | Benchmark local AI token speed, tool calling, and free VRAM/RAM |
+
+## Privacy & Security
+
+- Hivemind MCP runs **100% locally over stdio** on your machine — no external Hivemind cloud or telemetry.
+- API keys stay in your local `config/keys.env` and are never printed into MCP tool responses.
+- You can disconnect any agent cleanly at any time with `hivemind-mcp --disconnect <app|all>` or from **Settings -> Connect AI apps**.

@@ -1,5 +1,12 @@
 # What's new
 
+## 2026.12.11.1 — December 11, 2026
+
+- **New:** **Reliable Linux release (`HivemindControl-Linux-2026.12.11.1.tar.gz`)** built for Ubuntu 20.04/22.04/24.04+ and all major distros — zero-sudo per-user `install.sh`, PEP 668 safe (Python 3.10+ stdlib only), user-local Node 22 LTS (`~/.nvm` + `~/.local`, avoiding stale `apt` Node and `npm EACCES`), Wayland/X11/headless SSH launcher, `systemd --user` + XDG autostart fallback, desktop shortcut, and complete [Linux guide](LINUX.md).
+- **New:** **Public Control App as a First-Class MCP / Agent Plugin** — ships `plugin.json`, `mcp_config.json`, `hivemind-mcp` / `hivemind-mcp.cmd`, `--check`, `--print-config`, `--connect all`, Cursor support (alongside Claude Desktop, Claude Code, Codex, Antigravity, and OpenCode), and a dedicated [MCP & Plugin guide](MCP.md).
+- **Fixed:** **Cross-device Usage Overlay & laptop missing usage data** — removed the PC-only lock on usage refresh and overlay, added a draggable **Floating Usage HUD** + standalone pop-out window on every device (Windows, laptops, Linux, macOS, remote browsers), fixed `usage.pyc` collection on installed apps, and enabled automatic startup/on-demand usage collection.
+- **Improved:** **Major app loading & UI responsiveness overhaul** — eliminated 20s PowerShell WMI polling and blocking `git fetch` on startup, added TTL + single-flight API caching, gzip HTTP compression, immutable asset caching, visibility-aware polling, fixed the **Jobs** table layout (fixed columns, 80-row initial pagination, clean lead-log normalization, fixed `0 files0` display bug), and added animated Refresh transitions (spinning icon, top progress shimmer bar, and `"Updated"` confirmation) across screens.
+
 ## 2026.12.09.1 — December 9, 2026
 
 - **Improved:** - **Live thinking & reasoning previews in Chat**: While waiting for an answer, Chat now streams and displays each model's live thinking/reasoning text (Qwen4/OpenCode, Claude, Codex, and Antigravity) inside a live-scrolling card that auto-collapses into a toggleable `Reasoning` drawer once the reply arrives, without bloating saved chat transcripts.
