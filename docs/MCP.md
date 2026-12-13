@@ -12,7 +12,7 @@ Every Hivemind Control release (Windows and Linux) works in **two modes** out of
 | **Claude Desktop** | Yes | `claude_desktop_config.json` (Store/MSIX, AppData, macOS, Linux) |
 | **Claude Code** | Yes | `~/.claude.json` |
 | **Codex CLI** | Yes | `~/.codex/config.toml` |
-| **Antigravity** | Yes | `~/.gemini/config/mcp_config.json` |
+| **Antigravity** | Yes (Native Plugin) | `~/.gemini/config/plugins/hivemind/` (`plugin.json`, `mcp_config.json`, `rules/AGENTS.md`, `skills/hivemind-lead/SKILL.md`) |
 | **OpenCode** | Yes | `~/.config/opencode/opencode.json` |
 | **Cursor** | Yes | `~/.cursor/mcp.json` |
 | **Any other MCP client** | Yes (`--print-config`) | Standard `mcpServers.hivemind` JSON |
@@ -33,7 +33,7 @@ hivemind --connect all
 # Connect a single app
 hivemind --connect cursor
 
-# Verify the MCP server & list all 10 tools
+# Verify the MCP server & list all 14 tools
 hivemind-mcp --check
 
 # Print ready-to-paste JSON for any custom MCP client
@@ -47,6 +47,14 @@ Inside your install folder (`%LOCALAPPDATA%\Hivemind` by default):
 .\hivemind-mcp.cmd --check
 .\hivemind-mcp.cmd --print-config
 ```
+
+## Native Antigravity Plugin (Lead + All Workers)
+
+Connecting **Antigravity** (from **Settings -> Connect AI apps**, `hivemind --connect antigravity`, or `hivemind-mcp --connect antigravity`) installs Hivemind as a first-class native **Antigravity Plugin** under `~/.gemini/config/plugins/hivemind/` (on Windows + WSL, it automatically installs to your Windows `%USERPROFILE%\.gemini\config\plugins\hivemind\` using native Windows Python):
+
+- **MCP Server (`hivemind`):** Exposes all 14 tools with `hivemind_status`, `hivemind_models`, `hivemind_submit_job`, `hivemind_job`, and `hivemind_jobs` eager-loaded for instant Lead orchestration.
+- **Lead Rules (`rules/AGENTS.md`) & Skill (`skills/hivemind-lead/SKILL.md`):** Teaches Antigravity models how to inspect live workers (`hivemind_models`), route tasks by kind or explicit provider (`codex`, `claude`, `opencode:free2`, `opencode:local`, `ask:home`, `ask:groq`), isolate edits (`isolate: true`), poll in batches (`hivemind_job(ids=[...])`), and call Local AI, ComfyUI SDXL, and web search directly.
+- **Clean Toggle:** Manage or toggle the entire bundle as a single plugin inside Antigravity's **Customizations / Plugins** panel.
 
 ## Option 3: Manual MCP JSON Config
 

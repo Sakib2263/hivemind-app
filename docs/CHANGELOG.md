@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.14.3 — December 13, 2026
+
+- **New:** **Native Antigravity Plugin (`hivemind`)** — Connecting Antigravity (from **Settings → Connect AI apps** or `hivemind-mcp --connect antigravity`) now installs a full native plugin at `~/.gemini/config/plugins/hivemind/` (`plugin.json`, `mcp_config.json` with 14 MCP tools, Lead routing rules, `hivemind-lead` skill, and logo). Any Antigravity model can now act as Lead and delegate coding, review, research, and verification work across Claude Code, Codex, OpenCode, Local AI (Strata / `llama.cpp`), ComfyUI SDXL, and zero-key web search — including seamless Windows ↔ WSL job path normalization.
+
+## 2026.12.14.2 — December 13, 2026
+
+- **Improved:** **Optimal Strata Engine Setup for Custom & Uncensored Models** — Automatic zero-copy `.strata-links/` hardlink aliasing, cached Strata engine reuse, `served_model_id` mapping for OpenCode, and live Strata engine toggle wiring in Chat.
+
 ## 2026.12.14.1 — December 13, 2026
 
 - **New:** **Built-in Web Search & Page Fetch for Local AI & MCP (`hivemind_web_search`, `hivemind_web_fetch`)** — zero-API-key web search and clean page reading so Local AI always has working web search even if external search providers rate-limit.
