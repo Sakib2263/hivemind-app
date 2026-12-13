@@ -90,6 +90,10 @@ Every release ships `plugin.json` and `mcp_config.json` in the install folder. T
 | `hivemind_local_status` | Inspect local AI hardware, installed GGUF models, and running llama-server status |
 | `hivemind_local_download` | Track, pause, resume, or start Hugging Face GGUF downloads into any folder |
 | `hivemind_local_test` | Benchmark local AI token speed, tool calling, and free VRAM/RAM |
+| `hivemind_web_search` | Search the public web with zero API keys (DuckDuckGo + Wikipedia fallback) |
+| `hivemind_web_fetch` | Fetch and extract clean readable text from any public `http(s)` URL |
+| `hivemind_generate_image` | Generate photorealistic images locally via ComfyUI SDXL (auto GPU handoff + `./out/` preview) |
+| `hivemind_inspect_image` | Analyze local images using Local AI multimodal vision (`mmproj`) |
 
 ## Privacy & Security
 

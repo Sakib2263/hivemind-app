@@ -1,5 +1,12 @@
 # What's new
 
+## 2026.12.14.1 — December 13, 2026
+
+- **New:** **Built-in Web Search & Page Fetch for Local AI & MCP (`hivemind_web_search`, `hivemind_web_fetch`)** — zero-API-key web search and clean page reading so Local AI always has working web search even if external search providers rate-limit.
+- **New:** **Local Photorealistic Image Generation (`hivemind_generate_image`)** — integrates local ComfyUI SDXL checkpoints with automatic GPU VRAM handoff (unloads Local AI -> generates realistic PNG -> saves to `./out/` for instant inline Chat preview -> frees VRAM).
+- **New:** **Multimodal Vision for Local AI (`modalities: ["text", "image"]` + `hivemind_inspect_image`)** — enables Qwen4 and Gemma 4 image inputs via `mmproj` vision projectors directly in Chat and MCP.
+- **Improved:** **Dynamic Harness Chat UI** — live `GPU → Prompt → Think → Tools → Reply` stepper with animated progress bar, ticking timer, live `tok/s`, categorized tool-call cards with status icons, and an inline **Local AI Control Strip** right in the Chat composer (GPU state, Web/Vision/Engine toggles, live model download progress, and one-click Unload GPU).
+
 ## 2026.12.13.3 — December 13, 2026
 
 - **New:** **Live Chat status, Thinking & `tok/s` telemetry** — Chat replies now show what the model is doing in real time (`Loading into GPU`, `Reading prompt`, `Thinking`, `Running tool`, `Writing`), a ticking timer, live `tok/s`, final speed/token metrics, and a quick **Thinking (Off / Low / High)** toggle for Local AI.
