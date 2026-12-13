@@ -1,5 +1,17 @@
 # What's new
 
+## 2026.12.13.3 — December 13, 2026
+
+- **New:** **Live Chat status, Thinking & `tok/s` telemetry** — Chat replies now show what the model is doing in real time (`Loading into GPU`, `Reading prompt`, `Thinking`, `Running tool`, `Writing`), a ticking timer, live `tok/s`, final speed/token metrics, and a quick **Thinking (Off / Low / High)** toggle for Local AI.
+- **Improved:** **On-demand Local AI loading & 10-minute idle auto-unload** — Local AI no longer stays pinned in VRAM/RAM all day; it wakes automatically when Chat, a worker job, or an MCP tool needs it and cleanly unloads when idle (configurable: 5 / 10 / 15 / 30 min or Never, plus manual **Unload now**).
+- **New:** **Selectable Local AI engine (`llama.cpp` or Strata)** — Choose `llama.cpp` (default) or **Strata** in Setup (~2.2× faster decode and ~4× faster prompt prefill measured on a 12 GB RTX 3060 with Qwen4 35B), with both engines sharing on-demand loading and clean idle unload.
+- **New:** **Local AI Web Search & smarter intent routing** — Added optional Exa web search (`Setup → Local AI → Advanced`) so web questions search the web instead of reading local files or skills, plus live context-size sync after wake to prevent context overflows and eliminate stale `127.0.0.1` connection errors.
+- **Improved:** **WSL2 RAM hygiene & hardware-aware Local AI presets** — Added one-click 6 GB `.wslconfig` cap, **Free WSL RAM** button (also runs automatically before waking Local AI), automatic Gradle daemon stop after Android builds, a measured 64K speed preset, and opt-in uncensored model catalog with shard reuse.
+
+## 2026.12.11.2 — December 11, 2026
+
+- **Fixed:** Sign-in windows on Windows (Claude, Codex, Antigravity) now show the sign-in link and one-time code cleanly, without confusing colour-code text around them.
+
 ## 2026.12.11.1 — December 11, 2026
 
 - **New:** **Reliable Linux release (`HivemindControl-Linux-2026.12.11.1.tar.gz`)** built for Ubuntu 20.04/22.04/24.04+ and all major distros — zero-sudo per-user `install.sh`, PEP 668 safe (Python 3.10+ stdlib only), user-local Node 22 LTS (`~/.nvm` + `~/.local`, avoiding stale `apt` Node and `npm EACCES`), Wayland/X11/headless SSH launcher, `systemd --user` + XDG autostart fallback, desktop shortcut, and complete [Linux guide](LINUX.md).
