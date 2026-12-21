@@ -1,5 +1,15 @@
 # What's new
 
+## 2026.12.22.1 — December 22, 2026
+
+- **New:** **Automatic Updates (ON by default, toggleable in Settings)** — installed copies of Hivemind Control automatically check, SHA-256 verify, and install new releases when no jobs or chats are running. Toggle **Auto-update** on or off anytime from Settings or the update dialog.
+- **New:** **Voice-to-Text Input Prompts** — dictate chat prompts from PC or phone with the new Chat microphone button powered by local zero-VRAM CPU Whisper (`whisper.cpp` / `faster-whisper`, English default + multi-language `large-v3-turbo` support) with automatic browser dictation fallback.
+- **New:** **Windows Safe RAM Trimmer (Auto / Ask / Manual)** — safely trims idle working-set RAM from background apps before loading large local models (no apps closed) with one-click **Trim PC RAM** buttons in Setup and Chat.
+- **Improved:** **Exclusive Local Model Switching, Offloading & Cross-Model Handoff** — cleanly drains and unloads the running local model before loading another, clears stale MoE flags when switching to dense models, releases on-demand GPU VRAM when switching to cloud models, compacts cross-model handoff context, upgrades 12 GB VRAM KV cache to asymmetric `K=q8_0 / V=q4_0`, and adds optional Flint 1.1 40B MoE to the catalog.
+- **Improved:** **Local AI Folder-Scoped Permissions & Browser MCP Tools** — strictly scopes shell/read/write/edit access to the user-granted project folder (plus optional `.hivemind/project.yaml` `allowed_dirs`) and enables installed browser MCP servers (`obscura`, `chrome-devtools`, `playwright`) for tool-capable local models.
+- **Improved:** **Tiered Remote Control v2** — new **Phone access → Full remote control** switch lets your phone switch models (including Local AI and Codex), wake/unload/switch Local AI, trim PC RAM, dictate voice prompts, and view secret-redacted job logs.
+- **Fixed:** **Floating notification toast spam** — resolved repeated `"limit reached fixed"` toast replays on reload and backend open/resolved oscillation on stale usage data.
+
 ## 2026.12.14.3 — December 13, 2026
 
 - **New:** **Native Antigravity Plugin (`hivemind`)** — Connecting Antigravity (from **Settings → Connect AI apps** or `hivemind-mcp --connect antigravity`) now installs a full native plugin at `~/.gemini/config/plugins/hivemind/` (`plugin.json`, `mcp_config.json` with 14 MCP tools, Lead routing rules, `hivemind-lead` skill, and logo). Any Antigravity model can now act as Lead and delegate coding, review, research, and verification work across Claude Code, Codex, OpenCode, Local AI (Strata / `llama.cpp`), ComfyUI SDXL, and zero-key web search — including seamless Windows ↔ WSL job path normalization.
