@@ -1,5 +1,16 @@
 # What's new
 
+## 2026.12.22.8 — December 22, 2026
+
+- **Fixed:** **Windows stay alive through updates** — a window that is open while Hivemind updates reloads by itself, stays signed in and waits if you are writing a message. It no longer stays blank if a file was still being copied.
+- **Fixed:** **Slow updates no longer look failed** — on a slower PC the app keeps waiting while the update is still running, and a second click follows the same update instead of starting another one.
+- **Improved:** **Much lighter on slower PCs** — the job list opens far faster, the app stays quiet while its window is hidden or closed, and waiting for work costs almost no processor time.
+- **Improved:** **Chat shows only the models you can use** — Local AI appears once it is set up, and Claude, Codex and Antigravity once they are connected. The rest are listed under "Not connected yet" and open the right place to connect them.
+- **Improved:** switching to another model in the middle of a chat now carries over more of the conversation.
+- **Fixed:** **Usage history is complete and live** — tokens, limits and daily totals are collected all day, also when the Usage screen is closed. Days from before the first start, or that arrive late from another computer, are now counted.
+- **Fixed:** the Usage overlay shows short reset times that fit, AI models no longer calls Local AI "Connected" before it is set up, and "Start at login" stays off when you turn it off.
+- **Improved:** the memory limit on Windows now fits the size of the PC and never goes above your own setting.
+
 ## 2026.12.22.5 (Mac) — December 22, 2026
 
 - **Fixed:** **Windows stay alive through updates** — an open window reloads by itself after an update, stays signed in and waits if you are writing a message. If a file is missing or broken, the window repairs itself instead of staying blank.
