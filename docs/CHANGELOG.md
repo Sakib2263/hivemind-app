@@ -1,5 +1,12 @@
 # What's new
 
+## 2026.12.23.2 — December 23, 2026
+
+- **Fixed:** the new logo now also shows in the window title and the taskbar.
+- **Improved:** Relvark learns which AI model finishes each kind of work, counts the time lost on failed tries, and saves plans that are running low.
+- **Improved:** when a limit is reached, a plan has ended or a model is gone, your work moves to the next model and you get one short note.
+- **Improved:** checks after an update no longer use up your AI limits.
+
 ## 2026.12.23.1 — December 23, 2026
 
 - **New:** **Hivemind is now Relvark** — a new name and a new logo for the same app. Your settings, keys, chats and projects stay where they are, and the update replaces the old shortcuts by itself.
