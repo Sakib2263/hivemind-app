@@ -3,13 +3,13 @@
 **Works on:** Macs with Apple Silicon (M1 or newer), macOS 13 or newer. An Intel version is not available yet.
 
 ## Install
-1. Download **`Hivemind-<version>-arm64.dmg`** from the [Mac download](../../../raw/mac/Hivemind-2026.12.22.5-arm64.dmg).
+1. Download **`Hivemind-<version>-arm64.dmg`** from the [Mac release](../../../releases/tag/mac-v2026.12.22.5).
 2. Open it and drag **Hivemind** onto **Applications**.
 3. Open Hivemind from Applications. macOS says it can't check the app, because this beta is not signed with Apple yet. Click **Done**.
 4. Open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to Hivemind. You do this once.
 
 Hivemind opens its window and stays in the menu bar as a hexagon. No Terminal, no Homebrew, no admin password.
-To check the download first, run this in Terminal and compare it with [`SHA256SUMS-mac.txt`](../../../blob/mac/SHA256SUMS-mac.txt):
+To check the download first, run this in Terminal and compare it with `SHA256SUMS-mac.txt` on the release page:
 `shasum -a 256 ~/Downloads/Hivemind-*.dmg`
 
 ## First steps
