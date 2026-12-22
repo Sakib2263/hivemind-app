@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.22.5 (Mac) — December 22, 2026
+
+- **Fixed:** **Windows stay alive through updates** — an open window reloads by itself after an update, stays signed in and waits if you are writing a message. If a file is missing or broken, the window repairs itself instead of staying blank.
+- **New:** **Hivemind for Mac (beta)** — one download for Apple Silicon Macs. It lives in the menu bar, starts at login, restarts itself after a crash, and updates itself. If an update does not start, the previous version is put back.
+- **Improved:** **Chat shows only the models you can use** — Local AI appears once it is set up, and Claude, Codex and Antigravity once they are connected. The rest are listed under "Not connected yet" and open the right place to connect them.
+- **Fixed:** **Usage history is complete and live** — tokens, limits and daily totals are collected all day, also when the Usage screen is closed. Days from before the first start, or that arrive late from another computer, are now counted.
+- **Fixed:** the Usage overlay shows short reset times that fit, AI models no longer calls Local AI "Connected" before it is set up, and "Start at login" stays off when you turn it off.
+
 ## 2026.12.22.2 — December 22, 2026
 
 - **New:** **Decluttered Chat Composer with `/` Slash Commands & `@file` Picker** — grouped secondary turn knobs (`Effort`, `Thinking`, `Vision`, `Web search`, `Engine`, `Voice language`, `Trim PC RAM`, `Unload GPU`) into a clean **Options** popover with a live `tok/s` & context status pill, keyboard-navigable `/` commands (`/model`, `/mode`, `/compact`, `/new`, `/ram clean`, `/unload`, `/copy`, `/copy code`, `/clear`), and project-scoped `@file` fuzzy autocomplete.

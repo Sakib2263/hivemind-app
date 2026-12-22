@@ -10,12 +10,13 @@ One lead AI plans. Free and low-cost AIs do the typing. Scripts check every resu
 <p align="center">
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-F5A524?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
+[![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sakib2263/hivemind-app/raw/mac/Hivemind-2026.12.22.5-arm64.dmg)
 [![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-Ubuntu%20%2F%20All%20Distros%20%28.tar.gz%29-E95420?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
 
 </p>
 
-<p align="center"><b>Windows 10/11 (64-bit) &amp; Linux (Ubuntu 20.04–24.04+, Debian, Fedora, Arch).</b> Also works as an <b>MCP / Agent Plugin</b> for Claude Desktop, Claude Code, Codex, Antigravity, OpenCode &amp; Cursor.<br>
-No admin rights or sudo needed. <a href="#get-it">Install steps</a> · <a href="docs/LINUX.md">Linux guide</a></p>
+<p align="center"><b>Windows 10/11 (64-bit), macOS 13+ (Apple Silicon) &amp; Linux (Ubuntu 20.04–24.04+, Debian, Fedora, Arch).</b> Also works as an <b>MCP / Agent Plugin</b> for Claude Desktop, Claude Code, Codex, Antigravity, OpenCode &amp; Cursor.<br>
+No admin rights or sudo needed. <a href="#get-it">Install steps</a> · <a href="docs/MACOS.md">Mac guide</a> · <a href="docs/LINUX.md">Linux guide</a></p>
 
 <p align="center"><img alt="How Hivemind works" src="assets/how-it-works.svg" width="900"></p>
 
@@ -60,13 +61,14 @@ A measured side-by-side against a single premium agent is in progress and will b
 ## What you get
 | | |
 |---|---|
-| **Chats and projects** | Chat with your lead AI in any project folder, plan or act, attach files; each project keeps its chats, files and tasks. |
+| **Chats and projects** | Chat with Claude, Codex, Antigravity (Gemini) or a local model in any project folder: plan, act or auto, `/` commands, `@file`, voice typing. Only models that are ready are listed; the rest take you to where you connect them. |
 | **The worker engine** | Jobs run in the background on the best free model for each task: building, reviews, research, image checks, image generation, quick answers. New providers you add a key for are found and used automatically. |
 | **Checks that decide** | Every job carries a test. Fresh-eyes reviews check job instructions before work starts, and screenshots of every screen catch layout bugs. |
-| **Usage and cost** | Limits for every provider, day-by-day tokens, cost and success rate per model, kept on your PC. |
+| **Local AI** | Suggests models that fit your computer's memory, downloads and runs them, and unloads them when idle. |
+| **Usage and cost** | Limits, day-by-day tokens, cost and success rate per model, collected all day and kept on your PC. |
 | **AI models and setup** | One row per provider: sign in, add a key, see what it is used for. Checks with one fix button per problem. |
-| **Phone access** | Use it from your phone privately through Tailscale (free). Nothing is opened to the internet. |
-| **Save and update** | One click saves your work and installs new versions, with patch notes. |
+| **Phone access** | Use it from your phone privately through Tailscale (free). Nothing is opened to the internet. Push alerts through ntfy, Telegram or a webhook. |
+| **Looks after itself** | Starts at login, restarts after a crash and updates itself when idle, with patch notes. On a Mac, an update that does not start is undone. |
 
 ## A quick tour
 All screenshots use the app's sample-data mode. No real projects or files are shown.
@@ -125,13 +127,17 @@ Check the download (optional): its SHA-256 is in `SHA256SUMS.txt` on the same re
 `Get-FileHash .\HivemindControl-Setup-<version>.exe`.
 Updates: Hivemind Control tells you when a newer version is out and updates itself in one click; your settings, keys and projects stay. The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
 
+**Mac (Apple Silicon, macOS 13 or newer, beta):** download **`Hivemind-<version>-arm64.dmg`** from the [Mac download](https://github.com/Sakib2263/hivemind-app/raw/mac/Hivemind-2026.12.22.5-arm64.dmg).
+
+1. Open it and drag Hivemind onto Applications, then open it from there.
+2. macOS says it can't check the app, because this beta is not signed with Apple yet. Click **Done**, then **System Settings > Privacy & Security > Open Anyway**. You do this once.
+3. Hivemind lives in the menu bar and opens its window. Full [Mac guide](docs/MACOS.md).
+
 **Linux (Ubuntu 20.04 / 22.04 / 24.04+, Debian, Fedora, Arch — x86_64 & ARM64):** download **`HivemindControl-Linux-<version>.tar.gz`** from the [latest release](../../releases/latest), extract, and run `./install.sh` (no `sudo`, PEP 668 safe, Python 3.10+ stdlib only). See the full [Linux install & troubleshooting guide](docs/LINUX.md).
 
 **Use as an MCP / Agent Plugin (Windows & Linux):** open **Settings -> Connect AI apps** (or run `hivemind --connect all` / `hivemind-mcp --print-config` / `hivemind-mcp --check`). See the full [MCP & Agent Plugin guide](docs/MCP.md).
 
-macOS version is planned next.
-
-- [Requirements](docs/REQUIREMENTS.md) · [Linux guide](docs/LINUX.md) · [MCP & Plugin guide](docs/MCP.md) · [Questions and fixes](docs/FAQ.md) · [What's new](docs/CHANGELOG.md)
+- [Requirements](docs/REQUIREMENTS.md) · [Mac guide](docs/MACOS.md) · [Linux guide](docs/LINUX.md) · [MCP & Plugin guide](docs/MCP.md) · [Questions and fixes](docs/FAQ.md) · [What's new](docs/CHANGELOG.md)
 
 ## Licence
 Free for personal and other noncommercial use under the PolyForm Noncommercial License 1.0.0 ([LICENSE](LICENSE)).

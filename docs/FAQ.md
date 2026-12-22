@@ -6,11 +6,14 @@ The window lost its sign-in because the app restarted. Open it again from the sh
 **Windows says "Windows protected your PC".**
 This beta is not code-signed yet. Click **More info**, then **Run anyway**. You can check the file against `SHA256SUMS.txt` on the release page first.
 
+**macOS says it can't check Hivemind.**
+This beta is not signed with Apple yet. Click **Done**, then open **System Settings > Privacy & Security** and click **Open Anyway**. See the [Mac guide](MACOS.md).
+
 **The app doesn't open.**
-Right-click the Hivemind icon in the tray and choose **Restart**. Details are in `%LOCALAPPDATA%\Hivemind\logs`.
+Right-click the Hivemind icon in the tray and choose **Restart**. Details are in `%LOCALAPPDATA%\Hivemind\logs`. On a Mac, choose **Restart** or **Show logs** in the menu bar icon.
 
 **How do I update or uninstall?**
-Run the newer setup file from the releases page; your settings, keys and projects stay. Uninstall from Windows Settings > Apps > Hivemind Control.
+Run the newer setup file from the releases page; your settings, keys and projects stay. Uninstall from Windows Settings > Apps > Hivemind Control. On a Mac, see the [Mac guide](MACOS.md).
 
 **Save & update fails at the upload step.**
 Setup > This PC > **Install basics** installs Git. Then try again.
