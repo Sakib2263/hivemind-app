@@ -10,7 +10,7 @@ One lead AI plans. Free and low-cost AIs do the typing. Scripts check every resu
 <p align="center">
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-F5A524?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
-[![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/Sakib2263/hivemind-app/raw/mac/Hivemind-2026.12.22.5-arm64.dmg)
+[![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](../../raw/mac/Hivemind-2026.12.22.5-arm64.dmg)
 [![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-Ubuntu%20%2F%20All%20Distros%20%28.tar.gz%29-E95420?style=for-the-badge&logo=linux&logoColor=white)](../../releases/latest)
 
 </p>
@@ -127,7 +127,7 @@ Check the download (optional): its SHA-256 is in `SHA256SUMS.txt` on the same re
 `Get-FileHash .\HivemindControl-Setup-<version>.exe`.
 Updates: Hivemind Control tells you when a newer version is out and updates itself in one click; your settings, keys and projects stay. The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
 
-**Mac (Apple Silicon, macOS 13 or newer, beta):** download **`Hivemind-<version>-arm64.dmg`** from the [Mac download](https://github.com/Sakib2263/hivemind-app/raw/mac/Hivemind-2026.12.22.5-arm64.dmg).
+**Mac (Apple Silicon, macOS 13 or newer, beta):** download **`Hivemind-<version>-arm64.dmg`** from the [Mac download](../../raw/mac/Hivemind-2026.12.22.5-arm64.dmg).
 
 1. Open it and drag Hivemind onto Applications, then open it from there.
 2. macOS says it can't check the app, because this beta is not signed with Apple yet. Click **Done**, then **System Settings > Privacy & Security > Open Anyway**. You do this once.
