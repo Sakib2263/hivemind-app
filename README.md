@@ -1,10 +1,11 @@
 <p align="center">
-  <img alt="Hivemind Control" src="assets/logo-512.png" width="112">
+  <img alt="Relvark" src="assets/logo-512.png" width="112">
 </p>
 
-<h1 align="center">Hivemind Control</h1>
+<h1 align="center">Relvark</h1>
 
 <p align="center"><b>A whole AI team on your PC, run from one window.</b><br>
+Formerly Hivemind. <br>
 One lead AI plans. Free and low-cost AIs do the typing. Scripts check every result. You stay in charge.</p>
 
 <p align="center">
@@ -18,23 +19,23 @@ One lead AI plans. Free and low-cost AIs do the typing. Scripts check every resu
 <p align="center"><b>Windows 10/11 (64-bit), macOS 13+ (Apple Silicon) &amp; Linux (Ubuntu 20.04–24.04+, Debian, Fedora, Arch).</b> Also works as an <b>MCP / Agent Plugin</b> for Claude Desktop, Claude Code, Codex, Antigravity, OpenCode &amp; Cursor.<br>
 No admin rights or sudo needed. <a href="#get-it">Install steps</a> · <a href="docs/MACOS.md">Mac guide</a> · <a href="docs/LINUX.md">Linux guide</a></p>
 
-<p align="center"><img alt="How Hivemind works" src="assets/how-it-works.svg" width="900"></p>
+<p align="center"><img alt="How Relvark works" src="assets/how-it-works.svg" width="900"></p>
 
 ## Two ways to use it
-<p align="center"><img alt="Two ways to use Hivemind" src="assets/two-ways.svg" width="900"></p>
+<p align="center"><img alt="Two ways to use Relvark" src="assets/two-ways.svg" width="900"></p>
 
-- **As an MCP plugin inside your AI app.** Keep working in Claude Desktop, Claude Code, Codex, Antigravity, OpenCode, or Cursor as your lead. Every release includes `hivemind-mcp` + `plugin.json` / `mcp_config.json` (one-click **Connect** in Settings, or `hivemind --connect all` / `hivemind-mcp --print-config`). Hivemind runs the worker engine in the background, hands jobs to the right models, tracks limits and usage, and tells you when something needs you.
-- **Hivemind alone.** Do everything in the Hivemind window: chat, projects and jobs. Sign in to providers and add API keys from
-  the **AI models** screen; Hivemind finds the new models and starts using them.
+- **As an MCP plugin inside your AI app.** Keep working in Claude Desktop, Claude Code, Codex, Antigravity, OpenCode, or Cursor as your lead. Every release includes `relvark-mcp` + `plugin.json` / `mcp_config.json` (one-click **Connect** in Settings, or `relvark --connect all` / `relvark-mcp --print-config`). Relvark runs the worker engine in the background, hands jobs to the right models, tracks limits and usage, and tells you when something needs you.
+- **Relvark alone.** Do everything in the Relvark window: chat, projects and jobs. Sign in to providers and add API keys from
+  the **AI models** screen; Relvark finds the new models and starts using them.
 
 ## How much more you get
 <p align="center"><img alt="Work capacity per month" src="assets/capacity.svg" width="900"></p>
 
-Compared with using Claude and Codex alone, Hivemind added **about 40% more passed jobs and about 110% more tokens of work** per
+Compared with using Claude and Codex alone, Relvark added **about 40% more passed jobs and about 110% more tokens of work** per
 month on our test PC, at no extra cost. The extra work came from free models (OpenCode free models, Gemini, Groq and others)
 that would otherwise sit unused.
 
-| Per month (projected from 27 Oct - 19 Nov 2026) | Claude + Codex only | With Hivemind |
+| Per month (projected from 27 Oct - 19 Nov 2026) | Claude + Codex only | With Relvark |
 |---|---|---|
 | Tokens processed by workers | about 170 million | about 360 million (+110%) |
 | Jobs that passed their test | about 180 | about 250 (+40%) |
@@ -45,7 +46,7 @@ to 30. Your numbers depend on your accounts and the kind of work. Free models fa
 less than tokens.
 
 ## Why it costs less
-Premium AI time is the scarce part. Hivemind spends it on planning and judging, and hands the building to free models and plain scripts.
+Premium AI time is the scarce part. Relvark spends it on planning and judging, and hands the building to free models and plain scripts.
 From our own logs, 10-19 Nov 2026 (421 jobs):
 
 | | Jobs | Passed its check |
@@ -104,7 +105,7 @@ All screenshots use the app's sample-data mode. No real projects or files are sh
 4. Only passed work counts as done. You see every step in Jobs and get a note when something needs you.
 
 ## Your data stays yours
-- Everything runs on your own computer. There is no Hivemind server.
+- Everything runs on your own computer. There is no Relvark server.
 - Keys are stored on your PC only, never in chats, files or logs.
 - Usage history is kept locally and is never uploaded.
 - Phone access goes through your own private Tailscale network.
@@ -115,27 +116,27 @@ worker time. 7 runs passed on the first check; the rest were caught by the check
 re-run, with no bad change shipped. The lead AI wrote the plan and reviewed results; it typed almost none of the code.
 
 ## Get it
-**Windows 10 or 11 (64-bit):** download **`HivemindControl-Setup-<version>.exe`** from the
+**Windows 10 or 11 (64-bit):** download **`Relvark-Setup-<version>.exe`** from the
 [latest release](../../releases/latest) (under **Assets**) and run it.
 
 1. Run the setup file. It installs for your Windows account only, no admin rights needed, in about a minute.
 2. Windows may say *"Windows protected your PC"* because this beta is not signed yet. Click **More info -> Run anyway**.
-3. Hivemind Control opens. In **Setup**, install the tools you want with one click, then add a free key (OpenCode Zen or Groq)
+3. Relvark opens. In **Setup**, install the tools you want with one click, then add a free key (OpenCode Zen or Groq)
    or sign in to the AI accounts you already have. Everything else is optional.
 
 Check the download (optional): its SHA-256 is in `SHA256SUMS.txt` on the same release page. In PowerShell:
-`Get-FileHash .\HivemindControl-Setup-<version>.exe`.
-Updates: Hivemind Control tells you when a newer version is out and updates itself in one click; your settings, keys and projects stay. The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
+`Get-FileHash .\Relvark-Setup-<version>.exe`.
+Updates: Relvark tells you when a newer version is out and updates itself in one click; your settings, keys and projects stay. The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
 
-**Mac (Apple Silicon, macOS 13 or newer, beta):** download **`Hivemind-<version>-arm64.dmg`** from the [Mac release](../../releases/tag/mac-v2026.12.22.5).
+**Mac (Apple Silicon, macOS 13 or newer, beta):** download **`Hivemind-<version>-arm64.dmg`** from the [Mac release](../../releases/tag/mac-v2026.12.22.5). The Mac app still has the old name, Hivemind; the renamed version follows.
 
 1. Open it and drag Hivemind onto Applications, then open it from there.
 2. macOS says it can't check the app, because this beta is not signed with Apple yet. Click **Done**, then **System Settings > Privacy & Security > Open Anyway**. You do this once.
-3. Hivemind lives in the menu bar and opens its window. Full [Mac guide](docs/MACOS.md).
+3. It lives in the menu bar and opens its window. Full [Mac guide](docs/MACOS.md).
 
-**Linux (Ubuntu 20.04 / 22.04 / 24.04+, Debian, Fedora, Arch — x86_64 & ARM64):** download **`HivemindControl-Linux-<version>.tar.gz`** from the [latest release](../../releases/latest), extract, and run `./install.sh` (no `sudo`, PEP 668 safe, Python 3.10+ stdlib only). See the full [Linux install & troubleshooting guide](docs/LINUX.md).
+**Linux (Ubuntu 20.04 / 22.04 / 24.04+, Debian, Fedora, Arch — x86_64 & ARM64):** download **`Relvark-Linux-<version>.tar.gz`** from the [latest release](../../releases/latest), extract, and run `./install.sh` (no `sudo`, PEP 668 safe, Python 3.10+ stdlib only). See the full [Linux install & troubleshooting guide](docs/LINUX.md).
 
-**Use as an MCP / Agent Plugin (Windows & Linux):** open **Settings -> Connect AI apps** (or run `hivemind --connect all` / `hivemind-mcp --print-config` / `hivemind-mcp --check`). See the full [MCP & Agent Plugin guide](docs/MCP.md).
+**Use as an MCP / Agent Plugin (Windows & Linux):** open **Settings -> Connect AI apps** (or run `relvark --connect all` / `relvark-mcp --print-config` / `relvark-mcp --check`). See the full [MCP & Agent Plugin guide](docs/MCP.md).
 
 - [Requirements](docs/REQUIREMENTS.md) · [Mac guide](docs/MACOS.md) · [Linux guide](docs/LINUX.md) · [MCP & Plugin guide](docs/MCP.md) · [Questions and fixes](docs/FAQ.md) · [What's new](docs/CHANGELOG.md)
 

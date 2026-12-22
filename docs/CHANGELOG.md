@@ -1,5 +1,10 @@
 # What's new
 
+## 2026.12.23.1 — December 23, 2026
+
+- **New:** **Hivemind is now Relvark** — a new name and a new logo for the same app. Your settings, keys, chats and projects stay where they are, and the update replaces the old shortcuts by itself.
+- **Improved:** AI apps you connected before (Claude, Codex, Antigravity, opencode, Cursor) switch to the new name on the first start. Close and reopen them once.
+
 ## 2026.12.22.8 — December 22, 2026
 
 - **Fixed:** **Windows stay alive through updates** — a window that is open while Hivemind updates reloads by itself, stays signed in and waits if you are writing a message. It no longer stays blank if a file was still being copied.

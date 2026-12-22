@@ -1,6 +1,6 @@
 # Findings: what we measured, compared and learned
 
-A running record of real results from building and using Hivemind. Every number here comes from Hivemind's own logs
+A running record of real results from building and using Relvark. Every number here comes from Relvark's own logs
 (job events, checks, usage records) on the date shown. New findings are added at the top of each section.
 
 ## 1. Worker results (measured)
@@ -48,14 +48,14 @@ in the chain, but only behind a check that proves the work.
 ## 3. Comparisons
 
 ### OmniRoute (open-source AI gateway), reviewed 14 Nov 2026
-OmniRoute puts one endpoint in front of many AI providers and switches between them. Hivemind runs AI agents on real
+OmniRoute puts one endpoint in front of many AI providers and switches between them. Relvark runs AI agents on real
 jobs and checks the results. Different jobs, so we borrowed ideas, not code.
 - Adopted: three layers of fallback (whole provider, one login, one model) and scored routing (pass rate, speed,
   free first, quota left).
 - Maybe later, after our own test: prompt compression (claimed 15-95% savings, not verified); OmniRoute as an optional
   extra provider.
 - Not adopted: traffic disguise, intercepting secure connections, sharing consumer logins (terms of service and ban
-  risk), and open-by-default network settings. Hivemind stays on your own computer with an access code.
+  risk), and open-by-default network settings. Relvark stays on your own computer with an access code.
 
 ### Rewrite in Rust or Go? (14 Nov 2026)
 The slow part of starting the app is starting Linux (WSL), the local server and the browser window, not the language.
@@ -77,5 +77,5 @@ on demand is cheaper than any rewrite.
 - "30 minutes stuck vs 6 minutes": the stall-timer bug and the fix, shown on the live Jobs screen.
 - "Which free model actually finishes the job?": the success table above, re-measured each month.
 - "One task, five main agents": the same task run with different lead models (planned benchmark).
-- "How Hivemind protects your plan from its own workers": the task-list snapshot and restore.
+- "How Relvark protects your plan from its own workers": the task-list snapshot and restore.
 - "Why we didn't rewrite it in Rust": measure first, change the slow part only.

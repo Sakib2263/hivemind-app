@@ -6,3 +6,7 @@ graphify-out/
 
 # relay worker notes (local paths): never publish
 .relay.last
+
+# app settings folders in this repo
+.hivemind/
+.relvark/
