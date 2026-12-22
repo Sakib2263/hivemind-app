@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.22.2 — December 22, 2026
+
+- **New:** **Decluttered Chat Composer with `/` Slash Commands & `@file` Picker** — grouped secondary turn knobs (`Effort`, `Thinking`, `Vision`, `Web search`, `Engine`, `Voice language`, `Trim PC RAM`, `Unload GPU`) into a clean **Options** popover with a live `tok/s` & context status pill, keyboard-navigable `/` commands (`/model`, `/mode`, `/compact`, `/new`, `/ram clean`, `/unload`, `/copy`, `/copy code`, `/clear`), and project-scoped `@file` fuzzy autocomplete.
+- **New:** **Unified Models & Routing Hub** — consolidated **Providers & Keys**, **Local AI Lab & Voice**, and **Routing Studio** (visual drag-and-drop priority lanes with pass-rate badges and 1-click save) into three tabs on the AI Models screen.
+- **New:** **Visual Hardware Fit Bar & Local Whisper Voice Manager** — preview GPU VRAM weights, KV cache, system RAM spill, and live free PC RAM before downloading or loading local models, plus 1-click CPU-only Whisper voice model downloads (English & multi-language, 0 GB VRAM).
+- **Improved:** **Usage Command Overview & 1-Line Compact Mini-HUD** — streamlined Usage into three overview cards (**Live Quotas**, **Local & Free Savings ROI**, and **Reliability Pulse**) and added a collapsible 1-line mini-HUD mode.
+- **New:** **Remote Push Alerts & PWA Shortcuts** — send mobile push notifications on job completion or failure via **ntfy**, **Telegram Bot**, or **Webhook** (configured in **Phone access**), alongside PWA home-screen shortcuts and notification tap routing.
+
 ## 2026.12.22.1 — December 22, 2026
 
 - **New:** **Automatic Updates (ON by default, toggleable in Settings)** — installed copies of Hivemind Control automatically check, SHA-256 verify, and install new releases when no jobs or chats are running. Toggle **Auto-update** on or off anytime from Settings or the update dialog.
