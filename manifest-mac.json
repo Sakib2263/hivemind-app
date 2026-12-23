@@ -1,0 +1,7 @@
+{
+  "version": "2026.12.23.6",
+  "asset": "Relvark-2026.12.23.6-arm64.dmg",
+  "sha256": "fc523e6aad366b61820989a5d83f408db1a3b62519e049d4fd01f129905a78d0",
+  "arch": "arm64",
+  "min_macos": "13.0"
+}
