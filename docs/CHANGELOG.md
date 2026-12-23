@@ -1,11 +1,19 @@
 # What's new
 
-## 2026.12.23.2 — December 23, 2026
+## 2026.12.23.6 — December 23, 2026
 
 - **Fixed:** the new logo now also shows in the window title and the taskbar.
 - **Improved:** Relvark learns which AI model finishes each kind of work, counts the time lost on failed tries, and saves plans that are running low.
 - **Improved:** when a limit is reached, a plan has ended or a model is gone, your work moves to the next model and you get one short note.
 - **Improved:** checks after an update no longer use up your AI limits.
+- **Fixed:** the model chosen for you by default is always a chat model, never a music or picture model.
+- **Fixed:** AI providers you connect yourself are now really used for your work; before, they were skipped.
+- **Improved:** jobs start much sooner in large folders.
+- **Fixed:** a finished job shows as finished right away on the dashboard and the live map, and connected AI apps hear about it at once instead of checking now and then.
+- **New:** a progress bar for each project and chat: how many jobs are done, what each one is doing now, for how long, and why the others wait.
+- **New:** two more free coding models. Small jobs are shared between the free models that do them well, so daily limits last longer.
+- **Fixed:** free coding models work again when OpenCode no longer accepts a saved key.
+- **Improved:** a free model that gets stuck on a small job is replaced sooner.
 
 ## 2026.12.23.1 — December 23, 2026
 
