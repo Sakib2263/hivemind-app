@@ -8,12 +8,12 @@
 One lead AI plans. Free and low-cost AIs do the typing. Tests check every result. You stay in charge.<br>
 <sub>Formerly Hivemind.</sub></p>
 
-<p align="center">
+<div align="center">
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-4263FF?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/mac-v2026.12.23.6)
 
-</p>
+</div>
 
 <p align="center"><b>Windows 10/11 (64-bit) and macOS 13+ (Apple Silicon).</b> Beta, free for personal use. No admin rights needed.<br>
 <a href="#get-it">Install</a> · <a href="docs/GETTING-STARTED.md">First 10 minutes</a> · <a href="docs/MACOS.md">Mac guide</a> · <a href="docs/MCP.md">Use it inside Claude, Codex and others</a> · <a href="docs/FAQ.md">Questions</a> · <a href="docs/CHANGELOG.md">What's new</a></p>
