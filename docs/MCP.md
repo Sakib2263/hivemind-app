@@ -1,6 +1,6 @@
 # Using Relvark as an MCP Server / Agent Plugin
 
-Every Relvark release (Windows and Linux) works in **two modes** out of the box:
+Relvark works in **two modes** out of the box:
 
 1. **Standalone Control Center App** — open Relvark in its own window for chat, projects, jobs, usage analytics, and Local AI management.
 2. **MCP Server / Agent Plugin (`relvark-mcp`)** — connect Relvark directly into your favorite AI coding agent so that agent can delegate background jobs to free/low-cost/local models, vet plans, check status, and manage local GGUF models over standard MCP (Model Context Protocol, stdio JSON-RPC).
@@ -22,6 +22,8 @@ Every Relvark release (Windows and Linux) works in **two modes** out of the box:
 1. Open **Relvark**.
 2. Go to **Settings -> Connect AI apps** (or **Skills & tools -> MCP servers & plugins**).
 3. Click **Connect** next to any installed agent. Restart that agent once to load the `relvark` tools.
+
+On a Mac this is the way to connect.
 
 ## Option 2: Connect from the Terminal (Windows & Linux)
 

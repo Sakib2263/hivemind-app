@@ -1,5 +1,7 @@
 # Relvark on Linux (Ubuntu & All Major Distros)
 
+> **No Linux file in the current release yet.** The first one under the new name comes with a later release. The steps below are for that file.
+
 Relvark runs natively on Linux (Ubuntu 20.04 / 22.04 / 24.04 / 24.10+, Debian 12+, Pop!_OS, Linux Mint, Fedora, Arch, and headless SSH servers) with **zero `sudo` required** and **zero global `pip` packages** (100% PEP 668 compliant on Ubuntu 24.04+).
 
 ## Quick Install (1 Minute)

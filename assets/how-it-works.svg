@@ -9,14 +9,14 @@
   <path id="p1" d="M125 143H190"/><path id="p2" d="M350 143H414"/>
   <path id="fan1" d="M586 143C615 143 620 77 646 77"/><path id="fan2" d="M586 143C615 143 620 107 646 107"/><path id="fan3" d="M586 143C615 143 620 137 646 137"/><path id="fan4" d="M586 143C615 143 620 167 646 167"/><path id="fan5" d="M586 143C615 143 620 197 646 197"/><path id="fan6" d="M586 143C615 143 620 227 646 227"/><path id="fan7" d="M586 143C615 143 620 257 646 257"/>
   <path id="checkpath" d="M786 143H826"/><path id="passpath" d="M875 124C887 118 894 114 900 114"/>
-  <path id="failpath" d="M873 163V286H586V191"/>
+  <path id="failpath" d="M873 163V303H586V191"/>
 </defs>
 <rect width="960" height="350" rx="24" fill="url(#bg)"/><rect x="1" y="1" width="958" height="348" rx="23" fill="none" stroke="#2c3444"/>
 <text x="38" y="42" fill="#f3f5fb" font-size="21" font-weight="700">From your request to checked work</text><text x="38" y="65" fill="#8f9bb0" font-size="12">A lead AI breaks work into small jobs. Workers try each job; checks decide what happens next.</text>
 <!-- main flow lines -->
 <g fill="none" stroke="#394457" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M125 143H190"/><path d="M350 143H414"/><path d="M586 143C615 143 620 77 646 77M586 143C615 143 620 107 646 107M586 143C615 143 620 137 646 137M586 143C615 143 620 167 646 167M586 143C615 143 620 197 646 197M586 143C615 143 620 227 646 227M586 143C615 143 620 257 646 257"/><path d="M786 143H826"/></g>
 <path d="M875 124C887 118 894 114 900 114" fill="none" stroke="#69d8b0" stroke-width="2.5" marker-end="url(#doneArrow)"/>
-<path d="M873 163V286H586V191" fill="none" stroke="#ff8da2" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round" marker-end="url(#retryArrow)"/>
+<path d="M873 163V303H586V191" fill="none" stroke="#ff8da2" stroke-width="2.5" stroke-dasharray="7 6" stroke-linecap="round" marker-end="url(#retryArrow)"/>
 <!-- flow nodes -->
 <g text-anchor="middle">
  <rect x="40" y="111" width="85" height="64" rx="16" fill="#202a3a" stroke="#6f9aff" stroke-width="1.5"/><text x="82.5" y="150" fill="#f1f5ff" font-size="16" font-weight="650">You</text>
@@ -29,8 +29,8 @@
  <path d="M855 116L882 143 855 170 828 143Z" fill="#312d20" stroke="#f2c36d" stroke-width="1.5"/><text x="855" y="147" fill="#fff1d1" font-size="12" font-weight="700">Test</text>
  <rect x="826" y="48" width="110" height="64" rx="14" fill="#1c302e" stroke="#64d6ac" stroke-width="1.5"/><text x="881" y="73" fill="#dffff3" font-size="12" font-weight="700">Done</text><text x="881" y="96" fill="#a6d6c4" font-size="12">+ note to you</text>
 </g>
-<rect x="554" y="266" width="210" height="36" rx="18" fill="#2a2027" stroke="#995c70"/><text x="659" y="290" fill="#f4c4ce" font-size="12" font-weight="600" text-anchor="middle">Fail → next model tries</text>
-<text x="38" y="330" fill="#7f8ca2" font-size="12">Workers run in parallel where the job allows. A failed check returns the job to the queue for another model.</text>
+<rect x="600" y="285" width="210" height="36" rx="18" fill="#2a2027" stroke="#995c70"/><text x="705" y="308" fill="#f4c4ce" font-size="12" font-weight="600" text-anchor="middle">Fail → next model tries</text>
+<text x="38" y="334" fill="#7f8ca2" font-size="12">Jobs run side by side where possible. A failed check sends the job to another model.</text>
 <!-- sequenced moving dots; each segment gets a timed window in the 8s cycle -->
 <g fill="#e4ecff" filter="url(#glow)"><circle r="4.3"><animateMotion dur="8s" repeatCount="indefinite" begin="0s" keyTimes="0;.13;1" keyPoints="0;1;1" calcMode="linear"><mpath href="#p1"/></animateMotion></circle><circle r="4.3"><animateMotion dur="8s" repeatCount="indefinite" begin="0s" keyTimes="0;.13;.28;1" keyPoints="0;0;1;1" calcMode="linear"><mpath href="#p2"/></animateMotion></circle><circle r="4"><animateMotion dur="8s" repeatCount="indefinite" begin="0s" keyTimes="0;.28;.47;1" keyPoints="0;0;1;1" calcMode="linear"><mpath href="#fan2"/></animateMotion></circle><circle r="4.2" fill="#9cf1d4"><animateMotion dur="8s" repeatCount="indefinite" begin="0s" keyTimes="0;.47;.62;1" keyPoints="0;0;1;1" calcMode="linear"><mpath href="#checkpath"/></animateMotion></circle><circle r="4.2" fill="#9cf1d4"><animateMotion dur="8s" repeatCount="indefinite" begin="0s" keyTimes="0;.62;.78;1" keyPoints="0;0;1;1" calcMode="linear"><mpath href="#passpath"/></animateMotion></circle><circle r="4" fill="#ffc0cc"><animateMotion dur="8s" repeatCount="indefinite" begin="0s" keyTimes="0;.78;.92;1" keyPoints="0;0;1;1" calcMode="linear"><mpath href="#failpath"/></animateMotion></circle></g>
 </svg>

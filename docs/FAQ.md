@@ -1,7 +1,7 @@
 # Questions and fixes
 
 **Where did Hivemind go?**
-It has a new name: Relvark. It is the same app, and the update keeps your settings, keys, chats and projects. Close and reopen connected AI apps once after the update.
+It has a new name: Relvark. It is the same app, and the update keeps your settings, keys, chats and projects. Close and reopen connected AI apps once after the update. On a Mac the app may keep the old name in Applications until the update after this one.
 
 **It says "Open Relvark from its launcher".**
 The window lost its sign-in because the app restarted. Open it again from the shortcut.
@@ -18,6 +18,15 @@ Right-click the Relvark icon in the tray and choose **Restart**. Details are in 
 **How do I update or uninstall?**
 Run the newer setup file from the releases page; your settings, keys and projects stay. Uninstall from Windows Settings > Apps > Relvark. On a Mac, see the [Mac guide](MACOS.md).
 
+**Do I need to pay for anything?**
+No. Relvark is free for personal use, and one free AI account is enough to start. Paid plans you already have are used too.
+
+**Can I use it at work?**
+The licence covers personal and other noncommercial use only. See [LICENSE](../LICENSE).
+
+**Where is the Linux version?**
+There is no Linux file under the new name yet. It comes with a later release.
+
 **Save & update fails at the upload step.**
 Setup > This PC > **Install basics** installs Git. Then try again.
 
@@ -29,7 +38,7 @@ Settings (top right) > Phone access. Install Tailscale on the PC and the phone w
 Only the PC can turn sharing on or make a new link. New link signs the old phone out.
 
 **Is my data sent anywhere?**
-No. The app runs on your computer. Phone access goes through your private Tailscale network only.
+Not to us: there is no Relvark server. But the AI models you use see the work you give them. A job on a cloud model sends its instructions and the files it needs to that provider, and some free models may use your text for training. For private work, use a local model or a provider you trust. Phone access goes through your private Tailscale network only.
 
 **Still stuck?**
 Use "Copy diagnostics" on the error and send it to your assistant.

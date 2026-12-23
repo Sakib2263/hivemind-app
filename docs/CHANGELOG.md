@@ -1,5 +1,13 @@
 # What's new
 
+## 2026.12.23.6 (Mac) — December 23, 2026
+
+- **New:** **Hivemind for Mac is now Relvark** — a new name and logo for the same app. The old app updates itself. Your chats, keys, settings and "Start at login" choice stay, and connected AI apps follow.
+- **New:** the Mac app now has everything from the Windows versions 2026.12.22.8 to 2026.12.23.6, listed below.
+- **Improved:** the core of the Mac app is now native code.
+- **Improved:** if you move the app to another folder, connected AI apps like Claude and Codex keep working after you open it once.
+- **Improved:** an old menu bar icon closes by itself after an update, and the log file no longer grows without end.
+
 ## 2026.12.23.6 — December 23, 2026
 
 - **Fixed:** the new logo now also shows in the window title and the taskbar.
