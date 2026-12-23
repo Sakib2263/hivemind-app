@@ -68,16 +68,41 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 - **Inside the AI app you already use.** Claude Desktop, Claude Code, Codex, Antigravity, OpenCode or Cursor stays your lead. Press **Connect** in **Settings > Connect AI apps**, and it can hand jobs to Relvark. See the [guide](docs/MCP.md).
 - **On its own.** Chat, projects, jobs and sign-ins in the Relvark window.
 
-## What you get
+## What it can do for you
+| Kind of work | Examples |
+|---|---|
+| **Plan** | Break an idea into small steps, choose an approach, find the risks before work starts |
+| **Build** | New features, bug fixes, small edits, tests, refactoring, in any project folder |
+| **Review** | A second AI, often from another company, looks at the work of the first |
+| **Research and quick answers** | Compare options, search the web, read pages, summarise, translate |
+| **Words** | Documentation, release notes, product texts |
+| **Pictures** | Make images, or check a screenshot for layout mistakes, with a model that can see |
+| **Private work** | Do it with a model on your own computer, so nothing leaves it |
+
+### What is inside
 | | |
 |---|---|
-| **Chats and projects** | Chat with Claude, Codex, Antigravity (Gemini) or a local model in any project folder: plan, act or auto, `/` commands, `@file`, voice typing. Only models that are ready are listed; the rest take you to where you connect them. |
-| **Background jobs** | Building, reviews, research, image checks and quick answers run side by side. Add a key and Relvark finds the new models by itself. |
+| **Chats and projects** | Chat with Claude, Codex, Antigravity (Gemini) or a local model: plan, act or auto, `/` commands, `@file`, voice typing. Only models that are ready are listed; the rest take you to where you connect them. |
+| **Background jobs** | Jobs run side by side. Add a key and Relvark finds the new models by itself. |
 | **Tests that decide** | A model saying "done" is not enough. The test has to pass. |
+| **14 tools for your AI app** | Claude, Codex and the others can send jobs, follow them, check a plan, search the web, make images and run local models through Relvark. |
+| **Skills** | A skill teaches the AI your way of doing something. Add your own as a zip file and switch them on or off. The app comes without skills today. |
 | **Local AI** | Suggests models that fit your computer, downloads and runs them, and unloads them when idle. |
 | **Usage and cost** | Limits, tokens, cost and success rate per model and per day, collected all day and kept on your computer. |
-| **Phone access** | Private access through Tailscale (free). Alerts through ntfy, Telegram or a webhook. |
+| **Phone access** | See [below](#use-it-from-your-phone). |
 | **Looks after itself** | Starts at login, restarts after a crash, updates when idle. On a Mac, an update that does not start is undone. |
+
+## How it saves your paid plans
+Strong models are the scarce part. Relvark spends them on thinking and gives the rest to models that cost nothing.
+
+1. **Free first, when free is good enough.** Relvark remembers which model passed which kind of work, how long it took and how often it failed. A free model that does the job well goes first. One that keeps failing goes to the back.
+2. **Small jobs instead of one long chat.** Each worker gets the task and the files it needs, not the whole conversation. Your lead AI gets a short result back.
+3. **Tests cost no tokens.** They are normal programs on your computer.
+4. **Lost time counts too.** A slow free model that often fails is not cheap, so it does not go first for bigger work.
+5. **Low plans are spared.** A plan that would run dry is kept for work that needs it. When it is empty, the next model takes over.
+6. **Models on your own computer** can take jobs with no limit at all.
+
+You can always name a model yourself. Your choice goes first.
 
 ## A quick tour
 All screenshots use the app's sample-data mode. No real projects or files are shown.
@@ -123,33 +148,39 @@ These tools are good, and they solve different problems. This is where Relvark f
 
 <sub>From the tools' public pages, December 2026. They change quickly. Is something wrong? Open an issue and we fix it.</sub>
 
-## What we measured
-Compared with Claude and Codex alone, Relvark added **about 40% more passed jobs and about 110% more tokens of work** per month on our test PC, at no extra cost.
+## Use it from your phone
+<p align="center"><img alt="Your phone reaches Relvark on your computer through your private Tailscale network: chat, follow jobs, get alerts, and with full remote control switch models and read job logs" src="assets/remote.svg" width="900"></p>
 
-<p align="center"><img alt="Work capacity per month: 100% with Claude and Codex only, 139% passed jobs and 213% tokens with Relvark" src="assets/capacity.svg" width="900"></p>
+Start a job, leave the house, and look in from your phone. Turn it on in **Settings > Phone access** and scan the code. It uses Tailscale (free), so nothing is opened to the internet. **Full remote control** is off until you turn it on at the computer, and keys can never be seen from the phone. Alerts come through ntfy, Telegram or a webhook.
 
-| Per month (projected from 27 Oct - 19 Nov 2026) | Claude + Codex only | With Relvark |
-|---|---|---|
-| Tokens processed by workers | about 170 million | about 360 million (+110%) |
-| Jobs that passed their test | about 180 | about 250 (+40%) |
-| Extra cost | | $0 (free tiers) |
+## Case study: what free models add
+One person, one Windows PC, real projects, 10-25 November 2026. Every number comes from Relvark's own log.
 
-How we measured: every worker run is logged on the PC with its provider, tokens and test result. We added up 24 days and scaled
-to 30. Your numbers depend on your accounts and the kind of work. Free models fail their test more often, so passed jobs grow
-less than tokens.
+<p align="center"><img alt="Finished jobs: Codex alone 100%, with free models 149% over 16 days, 207% in the best 7 days" src="assets/free-models.svg" width="900"></p>
 
-**Not every free model is good at every job.** That is why the test decides. From our own logs, 10-19 Nov 2026 (421 jobs):
+| | |
+|---|---|
+| **+49% finished jobs** | from models that cost nothing, on top of what Codex finished, over all 16 days |
+| **+107% in the best week** | Free models finished more than Codex did. A month of such weeks would be about **double the work at no extra cost**. That is the best case, not the usual one |
+| **More than 1 in 4 stopped** | 28% of the results that looked finished failed their test. Without the test they would have been your problem |
+| **About 1 in 8 rescued** | 12% of the finished jobs had failed at first. Relvark tried again, mostly with another model |
 
-| | Jobs | Passed its check |
-|---|---|---|
-| Codex on a free ChatGPT sign-in | 178 | 79% |
-| OpenCode free models | 67 | 52% |
-| Antigravity (Gemini) | 13 | 54% |
-| Script workers (git, Android builds, screenshots, files) | 81 | 78% |
+A longer look, 27 October to 19 November, compared with Claude and Codex together: **about 40% more passed jobs and about 110% more tokens of work per month**, at no extra cost. More than half of all worker tokens came from models outside those two plans.
 
-A job only counts as done when its test passes; a model saying "done" is not enough. Failed tries move to the next model automatically.
+**And the honest part:** many of the jobs free models finished were small ones, and they fail more often. In the same log about 1 in 5 free coding tries passed, against 2 in 3 for Codex. They are worth it because they cost nothing and because the test catches the rest. Since then Relvark got better at choosing who goes first; we will publish the new numbers when there are enough of them. More results, also the bad ones, are in [Findings](docs/FINDINGS.md).
 
-One PC, one person's work: take it as an example, not a promise. More results, also the bad ones, are in [Findings](docs/FINDINGS.md).
+## What it needs from your computer
+Measured on a Mac mini (M4) with version 2026.12.23.6, a few minutes after a fresh start with no job running:
+
+| | |
+|---|---|
+| **Download** | 31 MB |
+| **On disk** | about 80 MB, plus the AI tools you add |
+| **Memory** | about 175 MB for the app, its workers and the menu bar icon together |
+| **Processor, idle** | about 0.1% of one core for each background part |
+
+The heavy work happens at the AI provider. Only Local AI needs a strong computer, and it unloads the model when it is idle.
+Recent versions also start jobs sooner and stay quiet while the window is closed.
 
 ## Get it
 **Windows 10 or 11 (64-bit):** download **`Relvark-Setup-<version>.exe`** from the
@@ -162,7 +193,7 @@ One PC, one person's work: take it as an example, not a promise. More results, a
 
 Check the download (optional): its SHA-256 is in `SHA256SUMS.txt` on the same release page. In PowerShell:
 `Get-FileHash .\Relvark-Setup-<version>.exe`.
-Updates: Relvark tells you when a newer version is out and updates itself in one click; your settings, keys and projects stay. The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
+The previous version stays on the Releases page if you ever need to go back. Uninstall from Windows Settings -> Apps.
 
 **Mac with Apple Silicon (M1 or newer), macOS 13 or newer:** download **`Relvark-<version>-arm64.dmg`** from the [Mac release](../../releases/tag/mac-v2026.12.23.6).
 
@@ -171,6 +202,8 @@ Updates: Relvark tells you when a newer version is out and updates itself in one
 3. It lives in the menu bar and opens its window. More in the [Mac guide](docs/MACOS.md).
 
 **You have Hivemind on your Mac?** Use the update inside the app. Everything stays.
+
+**Updates come by themselves.** Relvark looks for a new version every few hours, checks the download, and installs it when no job or chat is running. You can turn that off in Settings and press **Update** yourself. Keys, chats and projects stay.
 
 **Linux:** there is no download under the new name yet. It comes with a later release. The [Linux guide](docs/LINUX.md) is ready for it.
 
