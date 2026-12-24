@@ -1,5 +1,26 @@
 # What's new
 
+## 2026.12.25.3 — December 25, 2026
+
+- **New:** **a browser beside the chat.** You and the model see and use the same real page: open it, click, type. It has its own profile, apart from your normal browser. You type passwords yourself, and before the model sends, buys or deletes something it asks you.
+- **New:** **Chat and Build.** Chat talks, looks things up and plans; when it would build something, it asks first. Build does the work, tests it and tells you.
+- **New:** **the model asks while it works** and then goes on: allow once, always in this project, or no.
+- **New:** **your own skills as plain .md files.** Add one in Skills & tools or drop it in a chat; every model uses it when it fits.
+- **New:** **the Chief:** one chat for all your projects. It knows where things are and sends work to the right one.
+- **New:** **a live map** shows who works on what right now, and what was finished.
+- **New:** chats are kept per project and can go along to your other computers; every chat shows how full it is, and a new one starts with where the project stands.
+- **New:** choose the exact Claude version for a chat and see which one answered.
+- **New:** voice to text writes every sentence once and can send by itself.
+- **New:** jobs, activity and the live map in one Dashboard; Usage can show one PC or all of them together.
+- **New:** sign in to Claude, Codex and Antigravity in a clear two-step window, see which account is signed in, and sign out.
+- **New:** your own Google Colab session can be an extra model for a while. When it is gone, jobs go to your other models.
+- **New:** **Relvark for Linux**, one file for every distribution (AppImage) or a .deb.
+- **Fixed:** attached files arrive, show their progress and say why when one fails.
+- **Fixed:** free models are no longer skipped for half an hour after one slow start.
+- **Improved:** projects and Skills & tools open at once, solved problems leave the list by themselves, and waiting always shows what is happening.
+- **Faster:** Local AI does not read the same instructions and files again in every message.
+- **Safer:** setup suggests a better place than a small Windows drive or a USB disk.
+
 ## 2026.12.23.6 (Mac) — December 23, 2026
 
 - **New:** **Hivemind for Mac is now Relvark** — a new name and logo for the same app. The old app updates itself. Your chats, keys, settings and "Start at login" choice stay, and connected AI apps follow.

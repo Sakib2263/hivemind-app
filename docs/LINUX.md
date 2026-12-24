@@ -1,29 +1,21 @@
 # Relvark on Linux (Ubuntu & All Major Distros)
 
-> **No Linux file in the current release yet.** The first one under the new name comes with a later release. The steps below are for that file.
+Relvark runs on 64-bit PCs (x86_64) with a Linux from 2018 or newer: Ubuntu 20.04, Debian 10, Fedora 29 or later, Mint, Pop!_OS, Arch, and servers without a screen. It needs no `sudo` and brings its own Python. ARM computers are not supported yet.
 
-Relvark runs natively on Linux (Ubuntu 20.04 / 22.04 / 24.04 / 24.10+, Debian 12+, Pop!_OS, Linux Mint, Fedora, Arch, and headless SSH servers) with **zero `sudo` required** and **zero global `pip` packages** (100% PEP 668 compliant on Ubuntu 24.04+).
+## Quick install
 
-## Quick Install (1 Minute)
+**Any distribution, the AppImage:**
+1. Download `Relvark-<version>-x86_64.AppImage` from the [Linux release](../../../releases).
+2. Allow it to run: right-click > **Properties**, or `chmod +x Relvark-*.AppImage`.
+3. Double-click it. Relvark puts itself in your home folder and in the app menu; you can delete the download afterwards.
 
-1. Download `Relvark-Linux-<version>.tar.gz` from GitHub Releases.
-2. Extract and run the per-user installer:
-   ```bash
-   tar -xzf Relvark-Linux-*.tar.gz
-   cd relvark-*
-   ./install.sh
-   ```
-3. Launch Relvark from your Ubuntu Applications menu (**Relvark**) or from a terminal:
-   ```bash
-   relvark
-   ```
+**Ubuntu, Debian, Mint:** `relvark_<version>_amd64.deb` from the same page, opened with your software app.
 
-## Prerequisites & Tricky Ubuntu Edge Cases Handled Automatically
+Updates come inside the app. If a new version does not start, the old one comes back.
 
-- **Python 3.10+ (PEP 668 safe):** Relvark uses Python's standard library only — it never runs global `pip install` and never hits Ubuntu 24.04's `externally-managed-environment` error. On minimal Ubuntu installs, run:
-  ```bash
-  sudo apt update && sudo apt install -y python3 git curl
-  ```
+## Good to know
+
+- **You need** a browser, `git` and `curl`: `sudo apt install -y git curl`.
 - **Node.js 20+ without stale Ubuntu `apt` packages or `sudo npm` errors:** Ubuntu's built-in `apt` Node is often too old for `claude`, `codex`, and `opencode`. Clicking **Install AI tools** in Relvark automatically installs Node 22 LTS in user space (`~/.nvm`) and configures `NPM_CONFIG_PREFIX=~/.local`, avoiding `EACCES` permission errors completely.
 - **Wayland, X11, and Headless SSH:** On desktop sessions (`$DISPLAY` or `$WAYLAND_DISPLAY`), `relvark` opens your browser automatically via `xdg-open`. On headless SSH servers, it starts cleanly and prints the local URL (pair with Tailscale Serve under **Settings → Phone access** to use from your laptop or phone).
 - **Start on Login (`systemd --user` + XDG fallback):** Toggle **Start on login** in Relvark Settings. On Ubuntu/systemd desktops it manages `~/.config/systemd/user/relvark.service`; on containers or non-systemd distros it automatically falls back to `~/.config/autostart/relvark.desktop`.
@@ -61,6 +53,6 @@ The Linux release ships both the standalone Control Center **and** a ready-to-us
 ## Uninstall
 
 ```bash
-~/.local/share/relvark/uninstall.sh          # keeps your config & secrets
-~/.local/share/relvark/uninstall.sh --purge  # removes everything
+relvark --uninstall          # keeps your settings
+relvark --uninstall --purge  # removes everything
 ```

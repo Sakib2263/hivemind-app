@@ -12,10 +12,11 @@ One lead AI plans. Free and low-cost AIs do the typing. Tests check every result
 
 [![Download for Windows](https://img.shields.io/badge/Download%20for%20Windows-Installer%20%28.exe%29-4263FF?style=for-the-badge&logo=windows&logoColor=white)](../../releases/latest)
 [![Download for Mac](https://img.shields.io/badge/Download%20for%20Mac-Apple%20Silicon%20%28.dmg%29-1D1D1F?style=for-the-badge&logo=apple&logoColor=white)](../../releases/tag/mac-v2026.12.23.6)
+[![Download for Linux](https://img.shields.io/badge/Download%20for%20Linux-AppImage%20or%20.deb-0B9C8C?style=for-the-badge&logo=linux&logoColor=white)](../../releases/tag/linux-v2026.12.25.3)
 
 </div>
 
-<p align="center"><b>Windows 10/11 (64-bit) and macOS 13+ (Apple Silicon).</b> Beta, free for personal use. No admin rights needed.<br>
+<p align="center"><b>Windows 10/11 (64-bit), macOS 13+ (Apple Silicon) and Linux (64-bit).</b> Beta, free for personal use. No admin rights needed.<br>
 <a href="#get-it">Install</a> · <a href="docs/GETTING-STARTED.md">First 10 minutes</a> · <a href="docs/MACOS.md">Mac guide</a> · <a href="docs/MCP.md">Use it inside Claude, Codex and others</a> · <a href="docs/FAQ.md">Questions</a> · <a href="docs/CHANGELOG.md">What's new</a></p>
 
 ## What it is
@@ -26,14 +27,14 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 <p align="center"><img alt="What happens to one task: one AI alone stops at its limit; with Relvark a failed test moves the job to the next model until the test passes" src="assets/one-job.svg" width="900"></p>
 
 ## What's new
-**2026.12.23.6, for Windows and Mac** ([all changes](docs/CHANGELOG.md))
+**2026.12.25.3, for Windows and Linux** ([all changes](docs/CHANGELOG.md)). The Mac version follows.
 
-- **New name and logo.** Hivemind is now Relvark. Settings, keys, chats and projects stay.
-- **See the progress.** Each project and chat shows how many jobs are done, what runs now, and why the others wait.
-- **Learns from results.** Relvark learns which model finishes each kind of work, and saves plans that are running low.
-- **Limits don't stop you.** When a limit is reached or a plan ends, the next model takes over and you get one short note.
-- **More free work.** Two more free coding models. Small jobs are shared between the free models that do them well.
-- **Mac app renamed too.** The old Hivemind app updates itself to Relvark. The core of the Mac app now runs as native code.
+- **A browser beside the chat.** You and the model see and use the same real page. It has its own profile. You type passwords yourself, and before the model sends, buys or deletes something it asks you.
+- **Chat and Build.** Chat talks and plans, and asks before it builds. Build does the work, tests it, and asks while it works.
+- **The Chief.** One chat for all your projects: it knows where things are and sends work to the right one. A live map shows who works on what.
+- **Your own skills.** Drop a plain `.md` file in a chat, and every model uses it when it fits.
+- **Chats that stay.** They are kept per project, can go along to your other computers, and show how full they are.
+- **Relvark for Linux.** One file for every distribution, or a .deb.
 
 ## Who it's for
 | Good fit | Why |
@@ -82,11 +83,13 @@ Relvark turns the AI accounts you have, free ones included, into a team. A stron
 ### What is inside
 | | |
 |---|---|
-| **Chats and projects** | Chat with Claude, Codex, Antigravity (Gemini) or a local model: plan, act or auto, `/` commands, `@file`, voice typing. Only models that are ready are listed; the rest take you to where you connect them. |
+| **Chats and projects** | Chat with Claude, Codex, Antigravity (Gemini) or a local model. **Chat** talks and plans, **Build** does the work and asks while it works. `/` commands, `@file`, attachments, voice typing. Only models that are ready are listed; the rest take you to where you connect them. |
+| **Browser beside the chat** | A real page that you and the model both use, for pages that need clicking or your sign-in, and to try a page the model just built. |
+| **The Chief** | One chat for all projects, with search over them, and a live map of the work. |
 | **Background jobs** | Jobs run side by side. Add a key and Relvark finds the new models by itself. |
 | **Tests that decide** | A model saying "done" is not enough. The test has to pass. |
-| **14 tools for your AI app** | Claude, Codex and the others can send jobs, follow them, check a plan, search the web, make images and run local models through Relvark. |
-| **Skills** | A skill teaches the AI your way of doing something. Add your own as a zip file and switch them on or off. The app comes without skills today. |
+| **16 tools for your AI app** | Claude, Codex and the others can send jobs, follow them, check a plan, search the web, use the browser, make images and run local models through Relvark. |
+| **Skills** | A skill teaches the AI your way of doing something. Add your own as a plain `.md` file (or a zip) and switch them on or off. The app comes without skills today. |
 | **Local AI** | Suggests models that fit your computer, downloads and runs them, and unloads them when idle. |
 | **Usage and cost** | Limits, tokens, cost and success rate per model and per day, collected all day and kept on your computer. |
 | **Phone access** | See [below](#use-it-from-your-phone). |
@@ -111,7 +114,7 @@ All screenshots use the app's sample-data mode. No real projects or files are sh
 
 <img alt="Home screen" src="assets/shots/home-dark.png" width="900">
 
-**Chat.** Ask your lead AI to plan or act, in any project folder. Pick the model and effort.
+**Chat.** Talk and plan, or let it build, in any project folder. Pick the model and effort.
 
 <img alt="Chat screen" src="assets/shots/chats-dark.png" width="900">
 
@@ -205,7 +208,11 @@ The previous version stays on the Releases page if you ever need to go back. Uni
 
 **Updates come by themselves.** Relvark looks for a new version every few hours, checks the download, and installs it when no job or chat is running. You can turn that off in Settings and press **Update** yourself. Keys, chats and projects stay.
 
-**Linux:** there is no download under the new name yet. It comes with a later release. The [Linux guide](docs/LINUX.md) is ready for it.
+**Linux (64-bit PC, from 2018 or newer, such as Ubuntu 20.04, Debian 10 or Fedora 29):** download the **AppImage** from the [Linux release](../../releases/tag/linux-v2026.12.25.3).
+
+1. Allow it to run: right-click > **Properties**, or `chmod +x Relvark-*.AppImage`.
+2. Double-click it. Relvark puts itself in your home folder and in the app menu. No password is needed.
+3. On Ubuntu, Debian and Mint the **.deb** from the same page works too. More in the [Linux guide](docs/LINUX.md).
 
 **Next:** [your first 10 minutes](docs/GETTING-STARTED.md).
 
