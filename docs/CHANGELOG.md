@@ -1,5 +1,16 @@
 # What's new
 
+## 2026.12.25.6 — December 25, 2026
+
+- **New:** Save & update shows your version, looks for a new one and installs it.
+- **Improved:** a new user gets one clear first step, "Connect your first AI". What Relvark does not need is marked "Optional".
+- **Improved:** limits are shown only for accounts you have or used, and the "free" and "paid" marks are right.
+- **Improved:** on Linux, AppImage update tools load only what changed.
+- **Fixed:** cancelling a running command stops it at once, with everything it started.
+- **Fixed:** the usage overlay starts switched off and never covers the message box in small windows.
+- **Fixed:** on phones and in narrow windows, buttons no longer cover the text and nothing is cut off.
+- **Fixed:** hints say in plain words what to do, also without internet.
+
 ## 2026.12.25.3 — December 25, 2026
 
 - **New:** **a browser beside the chat.** You and the model see and use the same real page: open it, click, type. It has its own profile, apart from your normal browser. You type passwords yourself, and before the model sends, buys or deletes something it asks you.

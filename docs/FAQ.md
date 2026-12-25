@@ -16,7 +16,7 @@ This beta is not signed with Apple yet. Click **Done**, then open **System Setti
 Right-click the Relvark icon in the tray and choose **Restart**. Details are in `%LOCALAPPDATA%\Relvark\logs` (`%LOCALAPPDATA%\Hivemind\logs` if you installed it before the new name). On a Mac, choose **Restart** or **Show logs** in the menu bar icon.
 
 **How do I update or uninstall?**
-Run the newer setup file from the releases page; your settings, keys and projects stay. Uninstall from Windows Settings > Apps > Relvark. On a Mac, see the [Mac guide](MACOS.md).
+Relvark updates itself. To do it now: **Save & update** > **Check for updates**. Your settings, keys, chats and projects stay. Uninstall from Windows Settings > Apps > Relvark. On a Mac, see the [Mac guide](MACOS.md).
 
 **Do I need to pay for anything?**
 No. Relvark is free for personal use, and one free AI account is enough to start. Paid plans you already have are used too.
@@ -24,8 +24,14 @@ No. Relvark is free for personal use, and one free AI account is enough to start
 **Can I use it at work?**
 The licence covers personal and other noncommercial use only. See [LICENSE](../LICENSE).
 
-**Where is the Linux version?**
-There is no Linux file under the new name yet. It comes with a later release.
+**Why not use Claude Code, Codex, OpenCode or ZCode directly?**
+You can, and Relvark works together with them. It adds the change to another AI at a limit, a test for every job, and one window for all of it. [Side by side](WHY.md).
+
+**I am new. What do I need?**
+One AI. Open **AI models** and sign in to one you have, or add one free key. Everything else in Setup is marked "Optional".
+
+**Which file for Linux?**
+The AppImage runs everywhere; the .deb is for Ubuntu, Debian and Mint. See the [Linux guide](LINUX.md).
 
 **Save & update fails at the upload step.**
 Setup > This PC > **Install basics** installs Git. Then try again.
